@@ -48275,7 +48275,7 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:swissup/hyva-content-builder.git",
-                    "reference": "94c9dfcdc5f7e1f82ab2ddf347bd6efaeb43b876"
+                    "reference": "c7276cc8fa61d0f3f871191dbffbc4515c7ce43e"
                 },
                 "require": {
                     "hyva-themes/magento2-compat-module-fallback": "*",
@@ -48292,7 +48292,7 @@
                 "replace": {
                     "swissup/hyva-breeze-content-builder": "*"
                 },
-                "time": "2026-11-25T23:07:18+00:00",
+                "time": "2026-11-29T21:51:58+00:00",
                 "default-branch": true,
                 "type": "magento2-module",
                 "autoload": {
@@ -83423,12 +83423,12 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:swissup/module-argento-hyva.git",
-                    "reference": "21f80f8249dc96a67c829299fa28752b3ba249b6"
+                    "reference": "109396991c36e72ae9b04cd25c3934d55c539966"
                 },
                 "require": {
                     "hyva-themes/magento2-theme-module": "*"
                 },
-                "time": "2026-11-28T19:42:09+00:00",
+                "time": "2026-11-29T21:53:09+00:00",
                 "default-branch": true,
                 "type": "magento2-module",
                 "autoload": {
@@ -297456,9 +297456,12 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:swissup/theme-frontend-argentohyva-stripes.git",
-                    "reference": "9ab93415a54c93d6543fdb8ef55b7eb990d8ee88"
+                    "reference": "3c0503b233ca7c1ed1f8c003225b15ef8946fda4"
                 },
-                "time": "2026-11-28T19:47:21+00:00",
+                "require": {
+                    "swissup/module-image": "^1.0.0"
+                },
+                "time": "2026-11-29T21:56:33+00:00",
                 "default-branch": true,
                 "type": "magento2-theme",
                 "autoload": {

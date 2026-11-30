@@ -140,6 +140,34 @@
                     "OSL-3.0"
                 ],
                 "description": "CSS delivery optimizations for Magento"
+            },
+            {
+                "name": "swissup/module-css-shake",
+                "version": "1.2.3",
+                "version_normalized": "1.2.3.0",
+                "source": {
+                    "type": "git",
+                    "url": "git@github.com:swissup/module-css-shake.git",
+                    "reference": "c2965c7bcf6004d2a6c6af16ac91c5b95f415f93"
+                },
+                "require": {
+                    "php": "^8.1",
+                    "swissup/module-core": "^1.14.0"
+                },
+                "time": "2026-11-30T09:38:31+00:00",
+                "type": "magento2-module",
+                "autoload": {
+                    "files": [
+                        "registration.php"
+                    ],
+                    "psr-4": {
+                        "Swissup\\CssShake\\": ""
+                    }
+                },
+                "license": [
+                    "OSL-3.0"
+                ],
+                "description": "CSS delivery optimizations for Magento"
             }
         ]
     }

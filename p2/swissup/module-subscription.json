@@ -192,6 +192,38 @@
                     "OSL-3.0"
                 ],
                 "description": "Module that allows to link downloadable products to the virtual subscription"
+            },
+            {
+                "name": "swissup/module-subscription",
+                "version": "1.0.7",
+                "version_normalized": "1.0.7.0",
+                "source": {
+                    "type": "git",
+                    "url": "git@github.com:swissup/module-subscription.git",
+                    "reference": "ef75101741c5a983d7e69a5fee20cc0c505883e6"
+                },
+                "require": {
+                    "swissup/module-core": "^1.12.27"
+                },
+                "time": "2026-12-01T15:19:28+00:00",
+                "type": "magento2-module",
+                "extra": {
+                    "marketplace": {
+                        "hidden": true
+                    }
+                },
+                "autoload": {
+                    "files": [
+                        "registration.php"
+                    ],
+                    "psr-4": {
+                        "Swissup\\Subscription\\": ""
+                    }
+                },
+                "license": [
+                    "OSL-3.0"
+                ],
+                "description": "Module that allows to link downloadable products to the virtual subscription"
             }
         ]
     }

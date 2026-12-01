@@ -64,6 +64,189 @@
             },
             {
                 "name": "swissup/module-ajaxlayerednavigation",
+                "version": "dev-fix/ajax-block-cache-tags-116",
+                "version_normalized": "dev-fix/ajax-block-cache-tags-116",
+                "source": {
+                    "type": "git",
+                    "url": "git@github.com:swissup/module-ajaxlayerednavigation.git",
+                    "reference": "d73463aeee8c5b29531149dda217e10dbd38c140"
+                },
+                "require": {
+                    "magento/framework": ">=102.0",
+                    "magento/module-backend": ">=101.0",
+                    "magento/module-catalog": ">=103.0",
+                    "magento/module-catalog-inventory": ">=100.3",
+                    "magento/module-catalog-url-rewrite": ">=100.3",
+                    "magento/module-cms": ">=103.0",
+                    "magento/module-customer": ">=102.0",
+                    "magento/module-directory": ">=100.3",
+                    "magento/module-eav": ">=102.0",
+                    "magento/module-layered-navigation": ">=100.3",
+                    "magento/module-review": ">=100.3",
+                    "magento/module-store": ">=101.0",
+                    "magento/module-swatches": ">=100.3",
+                    "magento/module-theme": ">=101.0",
+                    "magento/module-widget": ">=101.1",
+                    "psr/log": "*",
+                    "swissup/module-core": "^1.12.27",
+                    "swissup/module-rtl": "^1.3.4"
+                },
+                "time": "2026-12-01T14:21:55+00:00",
+                "type": "magento2-module",
+                "extra": {
+                    "marketplace": {
+                        "gallery": [
+                            "https://docs.swissuplabs.com/images/marketplace/module-ajaxlayerednavigation.png"
+                        ],
+                        "links": {
+                            "docs": "https://docs.swissuplabs.com/m2/extensions/ajaxlayerednavigation/",
+                            "changelog": "https://docs.swissuplabs.com/m2/extensions/ajaxlayerednavigation/changelog/"
+                        }
+                    }
+                },
+                "autoload": {
+                    "files": [
+                        "registration.php"
+                    ],
+                    "psr-4": {
+                        "Swissup\\Ajaxlayerednavigation\\": ""
+                    }
+                },
+                "license": [
+                    "OSL-3.0"
+                ],
+                "description": "Advanced catalog filters with ajax and seo support",
+                "keywords": [
+                    "ajaxlayerednavigation",
+                    "filters",
+                    "layered navigation",
+                    "seo layered navigation"
+                ]
+            },
+            {
+                "name": "swissup/module-ajaxlayerednavigation",
+                "version": "dev-fix/ajax-representation-by-param-115",
+                "version_normalized": "dev-fix/ajax-representation-by-param-115",
+                "source": {
+                    "type": "git",
+                    "url": "git@github.com:swissup/module-ajaxlayerednavigation.git",
+                    "reference": "457069326ac248dbb6d9cf1e6793395353eee97d"
+                },
+                "require": {
+                    "magento/framework": ">=102.0",
+                    "magento/module-backend": ">=101.0",
+                    "magento/module-catalog": ">=103.0",
+                    "magento/module-catalog-inventory": ">=100.3",
+                    "magento/module-catalog-url-rewrite": ">=100.3",
+                    "magento/module-cms": ">=103.0",
+                    "magento/module-customer": ">=102.0",
+                    "magento/module-directory": ">=100.3",
+                    "magento/module-eav": ">=102.0",
+                    "magento/module-layered-navigation": ">=100.3",
+                    "magento/module-review": ">=100.3",
+                    "magento/module-store": ">=101.0",
+                    "magento/module-swatches": ">=100.3",
+                    "magento/module-theme": ">=101.0",
+                    "magento/module-widget": ">=101.1",
+                    "psr/log": "*",
+                    "swissup/module-core": "^1.12.27",
+                    "swissup/module-rtl": "^1.3.4"
+                },
+                "time": "2026-12-01T14:23:37+00:00",
+                "type": "magento2-module",
+                "extra": {
+                    "marketplace": {
+                        "gallery": [
+                            "https://docs.swissuplabs.com/images/marketplace/module-ajaxlayerednavigation.png"
+                        ],
+                        "links": {
+                            "docs": "https://docs.swissuplabs.com/m2/extensions/ajaxlayerednavigation/",
+                            "changelog": "https://docs.swissuplabs.com/m2/extensions/ajaxlayerednavigation/changelog/"
+                        }
+                    }
+                },
+                "autoload": {
+                    "files": [
+                        "registration.php"
+                    ],
+                    "psr-4": {
+                        "Swissup\\Ajaxlayerednavigation\\": ""
+                    }
+                },
+                "license": [
+                    "OSL-3.0"
+                ],
+                "description": "Advanced catalog filters with ajax and seo support",
+                "keywords": [
+                    "ajaxlayerednavigation",
+                    "filters",
+                    "layered navigation",
+                    "seo layered navigation"
+                ]
+            },
+            {
+                "name": "swissup/module-ajaxlayerednavigation",
+                "version": "dev-fix/all-products-router-prefix-114",
+                "version_normalized": "dev-fix/all-products-router-prefix-114",
+                "source": {
+                    "type": "git",
+                    "url": "git@github.com:swissup/module-ajaxlayerednavigation.git",
+                    "reference": "3ee526ce6711132a3f18e048b2fef3d6e2b9762e"
+                },
+                "require": {
+                    "magento/framework": ">=102.0",
+                    "magento/module-backend": ">=101.0",
+                    "magento/module-catalog": ">=103.0",
+                    "magento/module-catalog-inventory": ">=100.3",
+                    "magento/module-catalog-url-rewrite": ">=100.3",
+                    "magento/module-cms": ">=103.0",
+                    "magento/module-customer": ">=102.0",
+                    "magento/module-directory": ">=100.3",
+                    "magento/module-eav": ">=102.0",
+                    "magento/module-layered-navigation": ">=100.3",
+                    "magento/module-review": ">=100.3",
+                    "magento/module-store": ">=101.0",
+                    "magento/module-swatches": ">=100.3",
+                    "magento/module-theme": ">=101.0",
+                    "magento/module-widget": ">=101.1",
+                    "psr/log": "*",
+                    "swissup/module-core": "^1.12.27",
+                    "swissup/module-rtl": "^1.3.4"
+                },
+                "time": "2026-12-01T14:18:03+00:00",
+                "type": "magento2-module",
+                "extra": {
+                    "marketplace": {
+                        "gallery": [
+                            "https://docs.swissuplabs.com/images/marketplace/module-ajaxlayerednavigation.png"
+                        ],
+                        "links": {
+                            "docs": "https://docs.swissuplabs.com/m2/extensions/ajaxlayerednavigation/",
+                            "changelog": "https://docs.swissuplabs.com/m2/extensions/ajaxlayerednavigation/changelog/"
+                        }
+                    }
+                },
+                "autoload": {
+                    "files": [
+                        "registration.php"
+                    ],
+                    "psr-4": {
+                        "Swissup\\Ajaxlayerednavigation\\": ""
+                    }
+                },
+                "license": [
+                    "OSL-3.0"
+                ],
+                "description": "Advanced catalog filters with ajax and seo support",
+                "keywords": [
+                    "ajaxlayerednavigation",
+                    "filters",
+                    "layered navigation",
+                    "seo layered navigation"
+                ]
+            },
+            {
+                "name": "swissup/module-ajaxlayerednavigation",
                 "version": "dev-fix/issue-107-phpunit12-test-migration",
                 "version_normalized": "dev-fix/issue-107-phpunit12-test-migration",
                 "source": {
@@ -92,6 +275,128 @@
                     "swissup/module-rtl": "^1.3.4"
                 },
                 "time": "2026-07-21T13:10:49+00:00",
+                "type": "magento2-module",
+                "extra": {
+                    "marketplace": {
+                        "gallery": [
+                            "https://docs.swissuplabs.com/images/marketplace/module-ajaxlayerednavigation.png"
+                        ],
+                        "links": {
+                            "docs": "https://docs.swissuplabs.com/m2/extensions/ajaxlayerednavigation/",
+                            "changelog": "https://docs.swissuplabs.com/m2/extensions/ajaxlayerednavigation/changelog/"
+                        }
+                    }
+                },
+                "autoload": {
+                    "files": [
+                        "registration.php"
+                    ],
+                    "psr-4": {
+                        "Swissup\\Ajaxlayerednavigation\\": ""
+                    }
+                },
+                "license": [
+                    "OSL-3.0"
+                ],
+                "description": "Advanced catalog filters with ajax and seo support",
+                "keywords": [
+                    "ajaxlayerednavigation",
+                    "filters",
+                    "layered navigation",
+                    "seo layered navigation"
+                ]
+            },
+            {
+                "name": "swissup/module-ajaxlayerednavigation",
+                "version": "dev-fix/rating-range-whitelist-118",
+                "version_normalized": "dev-fix/rating-range-whitelist-118",
+                "source": {
+                    "type": "git",
+                    "url": "git@github.com:swissup/module-ajaxlayerednavigation.git",
+                    "reference": "2275442e57d4a59289fa7f77b5b0075b91a4785e"
+                },
+                "require": {
+                    "magento/framework": ">=102.0",
+                    "magento/module-backend": ">=101.0",
+                    "magento/module-catalog": ">=103.0",
+                    "magento/module-catalog-inventory": ">=100.3",
+                    "magento/module-catalog-url-rewrite": ">=100.3",
+                    "magento/module-cms": ">=103.0",
+                    "magento/module-customer": ">=102.0",
+                    "magento/module-directory": ">=100.3",
+                    "magento/module-eav": ">=102.0",
+                    "magento/module-layered-navigation": ">=100.3",
+                    "magento/module-review": ">=100.3",
+                    "magento/module-store": ">=101.0",
+                    "magento/module-swatches": ">=100.3",
+                    "magento/module-theme": ">=101.0",
+                    "magento/module-widget": ">=101.1",
+                    "psr/log": "*",
+                    "swissup/module-core": "^1.12.27",
+                    "swissup/module-rtl": "^1.3.4"
+                },
+                "time": "2026-12-01T14:20:27+00:00",
+                "type": "magento2-module",
+                "extra": {
+                    "marketplace": {
+                        "gallery": [
+                            "https://docs.swissuplabs.com/images/marketplace/module-ajaxlayerednavigation.png"
+                        ],
+                        "links": {
+                            "docs": "https://docs.swissuplabs.com/m2/extensions/ajaxlayerednavigation/",
+                            "changelog": "https://docs.swissuplabs.com/m2/extensions/ajaxlayerednavigation/changelog/"
+                        }
+                    }
+                },
+                "autoload": {
+                    "files": [
+                        "registration.php"
+                    ],
+                    "psr-4": {
+                        "Swissup\\Ajaxlayerednavigation\\": ""
+                    }
+                },
+                "license": [
+                    "OSL-3.0"
+                ],
+                "description": "Advanced catalog filters with ajax and seo support",
+                "keywords": [
+                    "ajaxlayerednavigation",
+                    "filters",
+                    "layered navigation",
+                    "seo layered navigation"
+                ]
+            },
+            {
+                "name": "swissup/module-ajaxlayerednavigation",
+                "version": "dev-fix/single-filter-scalar-cast-117",
+                "version_normalized": "dev-fix/single-filter-scalar-cast-117",
+                "source": {
+                    "type": "git",
+                    "url": "git@github.com:swissup/module-ajaxlayerednavigation.git",
+                    "reference": "57fee4cdea126e531f7d43bb5a51799613f46059"
+                },
+                "require": {
+                    "magento/framework": ">=102.0",
+                    "magento/module-backend": ">=101.0",
+                    "magento/module-catalog": ">=103.0",
+                    "magento/module-catalog-inventory": ">=100.3",
+                    "magento/module-catalog-url-rewrite": ">=100.3",
+                    "magento/module-cms": ">=103.0",
+                    "magento/module-customer": ">=102.0",
+                    "magento/module-directory": ">=100.3",
+                    "magento/module-eav": ">=102.0",
+                    "magento/module-layered-navigation": ">=100.3",
+                    "magento/module-review": ">=100.3",
+                    "magento/module-store": ">=101.0",
+                    "magento/module-swatches": ">=100.3",
+                    "magento/module-theme": ">=101.0",
+                    "magento/module-widget": ">=101.1",
+                    "psr/log": "*",
+                    "swissup/module-core": "^1.12.27",
+                    "swissup/module-rtl": "^1.3.4"
+                },
+                "time": "2026-12-01T14:19:38+00:00",
                 "type": "magento2-module",
                 "extra": {
                     "marketplace": {

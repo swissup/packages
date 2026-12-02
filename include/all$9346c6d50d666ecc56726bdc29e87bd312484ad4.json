@@ -102408,6 +102408,34 @@
                 ],
                 "description": "Keep an eye on your checkout page and get notified if something is wrong."
             },
+            "1.0.15": {
+                "name": "swissup/module-checkout-doctor",
+                "version": "1.0.15",
+                "version_normalized": "1.0.15.0",
+                "source": {
+                    "type": "git",
+                    "url": "git@github.com:swissup/module-checkout-doctor.git",
+                    "reference": "3515ca6e31dd52b917437aeb3fda9c98b4efa2c3"
+                },
+                "require": {
+                    "php": "^8.1",
+                    "swissup/module-checkout": "^1.5.6"
+                },
+                "time": "2026-12-02T09:31:24+00:00",
+                "type": "magento2-module",
+                "autoload": {
+                    "files": [
+                        "registration.php"
+                    ],
+                    "psr-4": {
+                        "Swissup\\CheckoutDoctor\\": ""
+                    }
+                },
+                "license": [
+                    "OSL-3.0"
+                ],
+                "description": "Keep an eye on your checkout page and get notified if something is wrong."
+            },
             "1.0.2": {
                 "name": "swissup/module-checkout-doctor",
                 "version": "1.0.2",
@@ -102639,13 +102667,13 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:swissup/module-checkout-doctor.git",
-                    "reference": "35631048f53cf1293ebfb9032f67779f8301350f"
+                    "reference": "3515ca6e31dd52b917437aeb3fda9c98b4efa2c3"
                 },
                 "require": {
                     "php": "^8.1",
                     "swissup/module-checkout": "^1.5.6"
                 },
-                "time": "2026-12-01T15:10:57+00:00",
+                "time": "2026-12-02T09:31:24+00:00",
                 "default-branch": true,
                 "type": "magento2-module",
                 "autoload": {

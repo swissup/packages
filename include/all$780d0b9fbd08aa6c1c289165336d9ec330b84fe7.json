@@ -65782,14 +65782,14 @@
                     "seo layered navigation"
                 ]
             },
-            "dev-fix/ajax-block-cache-tags-116": {
+            "dev-fix/decimal-filter-review-findings": {
                 "name": "swissup/module-ajaxlayerednavigation",
-                "version": "dev-fix/ajax-block-cache-tags-116",
-                "version_normalized": "dev-fix/ajax-block-cache-tags-116",
+                "version": "dev-fix/decimal-filter-review-findings",
+                "version_normalized": "dev-fix/decimal-filter-review-findings",
                 "source": {
                     "type": "git",
                     "url": "git@github.com:swissup/module-ajaxlayerednavigation.git",
-                    "reference": "297df23abd236b55f11414847f7dad943a44e96f"
+                    "reference": "1931cecf55b536fc8875af5453950bab30893c2d"
                 },
                 "require": {
                     "magento/framework": ">=102.0",
@@ -65811,129 +65811,7 @@
                     "swissup/module-core": "^1.12.27",
                     "swissup/module-rtl": "^1.3.4"
                 },
-                "time": "2026-12-01T14:21:55+00:00",
-                "type": "magento2-module",
-                "extra": {
-                    "marketplace": {
-                        "gallery": [
-                            "https://docs.swissuplabs.com/images/marketplace/module-ajaxlayerednavigation.png"
-                        ],
-                        "links": {
-                            "docs": "https://docs.swissuplabs.com/m2/extensions/ajaxlayerednavigation/",
-                            "changelog": "https://docs.swissuplabs.com/m2/extensions/ajaxlayerednavigation/changelog/"
-                        }
-                    }
-                },
-                "autoload": {
-                    "files": [
-                        "registration.php"
-                    ],
-                    "psr-4": {
-                        "Swissup\\Ajaxlayerednavigation\\": ""
-                    }
-                },
-                "license": [
-                    "OSL-3.0"
-                ],
-                "description": "Advanced catalog filters with ajax and seo support",
-                "keywords": [
-                    "ajaxlayerednavigation",
-                    "filters",
-                    "layered navigation",
-                    "seo layered navigation"
-                ]
-            },
-            "dev-fix/ajax-representation-by-param-115": {
-                "name": "swissup/module-ajaxlayerednavigation",
-                "version": "dev-fix/ajax-representation-by-param-115",
-                "version_normalized": "dev-fix/ajax-representation-by-param-115",
-                "source": {
-                    "type": "git",
-                    "url": "git@github.com:swissup/module-ajaxlayerednavigation.git",
-                    "reference": "5931d384216c568fc591cf8671e3bb518a7fb46c"
-                },
-                "require": {
-                    "magento/framework": ">=102.0",
-                    "magento/module-backend": ">=101.0",
-                    "magento/module-catalog": ">=103.0",
-                    "magento/module-catalog-inventory": ">=100.3",
-                    "magento/module-catalog-url-rewrite": ">=100.3",
-                    "magento/module-cms": ">=103.0",
-                    "magento/module-customer": ">=102.0",
-                    "magento/module-directory": ">=100.3",
-                    "magento/module-eav": ">=102.0",
-                    "magento/module-layered-navigation": ">=100.3",
-                    "magento/module-review": ">=100.3",
-                    "magento/module-store": ">=101.0",
-                    "magento/module-swatches": ">=100.3",
-                    "magento/module-theme": ">=101.0",
-                    "magento/module-widget": ">=101.1",
-                    "psr/log": "*",
-                    "swissup/module-core": "^1.12.27",
-                    "swissup/module-rtl": "^1.3.4"
-                },
-                "time": "2026-12-01T14:23:37+00:00",
-                "type": "magento2-module",
-                "extra": {
-                    "marketplace": {
-                        "gallery": [
-                            "https://docs.swissuplabs.com/images/marketplace/module-ajaxlayerednavigation.png"
-                        ],
-                        "links": {
-                            "docs": "https://docs.swissuplabs.com/m2/extensions/ajaxlayerednavigation/",
-                            "changelog": "https://docs.swissuplabs.com/m2/extensions/ajaxlayerednavigation/changelog/"
-                        }
-                    }
-                },
-                "autoload": {
-                    "files": [
-                        "registration.php"
-                    ],
-                    "psr-4": {
-                        "Swissup\\Ajaxlayerednavigation\\": ""
-                    }
-                },
-                "license": [
-                    "OSL-3.0"
-                ],
-                "description": "Advanced catalog filters with ajax and seo support",
-                "keywords": [
-                    "ajaxlayerednavigation",
-                    "filters",
-                    "layered navigation",
-                    "seo layered navigation"
-                ]
-            },
-            "dev-fix/all-products-router-prefix-114": {
-                "name": "swissup/module-ajaxlayerednavigation",
-                "version": "dev-fix/all-products-router-prefix-114",
-                "version_normalized": "dev-fix/all-products-router-prefix-114",
-                "source": {
-                    "type": "git",
-                    "url": "git@github.com:swissup/module-ajaxlayerednavigation.git",
-                    "reference": "3ee526ce6711132a3f18e048b2fef3d6e2b9762e"
-                },
-                "require": {
-                    "magento/framework": ">=102.0",
-                    "magento/module-backend": ">=101.0",
-                    "magento/module-catalog": ">=103.0",
-                    "magento/module-catalog-inventory": ">=100.3",
-                    "magento/module-catalog-url-rewrite": ">=100.3",
-                    "magento/module-cms": ">=103.0",
-                    "magento/module-customer": ">=102.0",
-                    "magento/module-directory": ">=100.3",
-                    "magento/module-eav": ">=102.0",
-                    "magento/module-layered-navigation": ">=100.3",
-                    "magento/module-review": ">=100.3",
-                    "magento/module-store": ">=101.0",
-                    "magento/module-swatches": ">=100.3",
-                    "magento/module-theme": ">=101.0",
-                    "magento/module-widget": ">=101.1",
-                    "psr/log": "*",
-                    "swissup/module-core": "^1.12.27",
-                    "swissup/module-rtl": "^1.3.4"
-                },
-                "time": "2026-12-01T14:18:03+00:00",
+                "time": "2026-12-03T14:49:35+00:00",
                 "type": "magento2-module",
                 "extra": {
                     "marketplace": {
@@ -66026,250 +65904,6 @@
                     "seo layered navigation"
                 ]
             },
-            "dev-fix/rating-range-whitelist-118": {
-                "name": "swissup/module-ajaxlayerednavigation",
-                "version": "dev-fix/rating-range-whitelist-118",
-                "version_normalized": "dev-fix/rating-range-whitelist-118",
-                "source": {
-                    "type": "git",
-                    "url": "git@github.com:swissup/module-ajaxlayerednavigation.git",
-                    "reference": "2275442e57d4a59289fa7f77b5b0075b91a4785e"
-                },
-                "require": {
-                    "magento/framework": ">=102.0",
-                    "magento/module-backend": ">=101.0",
-                    "magento/module-catalog": ">=103.0",
-                    "magento/module-catalog-inventory": ">=100.3",
-                    "magento/module-catalog-url-rewrite": ">=100.3",
-                    "magento/module-cms": ">=103.0",
-                    "magento/module-customer": ">=102.0",
-                    "magento/module-directory": ">=100.3",
-                    "magento/module-eav": ">=102.0",
-                    "magento/module-layered-navigation": ">=100.3",
-                    "magento/module-review": ">=100.3",
-                    "magento/module-store": ">=101.0",
-                    "magento/module-swatches": ">=100.3",
-                    "magento/module-theme": ">=101.0",
-                    "magento/module-widget": ">=101.1",
-                    "psr/log": "*",
-                    "swissup/module-core": "^1.12.27",
-                    "swissup/module-rtl": "^1.3.4"
-                },
-                "time": "2026-12-01T14:20:27+00:00",
-                "type": "magento2-module",
-                "extra": {
-                    "marketplace": {
-                        "gallery": [
-                            "https://docs.swissuplabs.com/images/marketplace/module-ajaxlayerednavigation.png"
-                        ],
-                        "links": {
-                            "docs": "https://docs.swissuplabs.com/m2/extensions/ajaxlayerednavigation/",
-                            "changelog": "https://docs.swissuplabs.com/m2/extensions/ajaxlayerednavigation/changelog/"
-                        }
-                    }
-                },
-                "autoload": {
-                    "files": [
-                        "registration.php"
-                    ],
-                    "psr-4": {
-                        "Swissup\\Ajaxlayerednavigation\\": ""
-                    }
-                },
-                "license": [
-                    "OSL-3.0"
-                ],
-                "description": "Advanced catalog filters with ajax and seo support",
-                "keywords": [
-                    "ajaxlayerednavigation",
-                    "filters",
-                    "layered navigation",
-                    "seo layered navigation"
-                ]
-            },
-            "dev-fix/single-filter-scalar-cast-117": {
-                "name": "swissup/module-ajaxlayerednavigation",
-                "version": "dev-fix/single-filter-scalar-cast-117",
-                "version_normalized": "dev-fix/single-filter-scalar-cast-117",
-                "source": {
-                    "type": "git",
-                    "url": "git@github.com:swissup/module-ajaxlayerednavigation.git",
-                    "reference": "57fee4cdea126e531f7d43bb5a51799613f46059"
-                },
-                "require": {
-                    "magento/framework": ">=102.0",
-                    "magento/module-backend": ">=101.0",
-                    "magento/module-catalog": ">=103.0",
-                    "magento/module-catalog-inventory": ">=100.3",
-                    "magento/module-catalog-url-rewrite": ">=100.3",
-                    "magento/module-cms": ">=103.0",
-                    "magento/module-customer": ">=102.0",
-                    "magento/module-directory": ">=100.3",
-                    "magento/module-eav": ">=102.0",
-                    "magento/module-layered-navigation": ">=100.3",
-                    "magento/module-review": ">=100.3",
-                    "magento/module-store": ">=101.0",
-                    "magento/module-swatches": ">=100.3",
-                    "magento/module-theme": ">=101.0",
-                    "magento/module-widget": ">=101.1",
-                    "psr/log": "*",
-                    "swissup/module-core": "^1.12.27",
-                    "swissup/module-rtl": "^1.3.4"
-                },
-                "time": "2026-12-01T14:19:38+00:00",
-                "type": "magento2-module",
-                "extra": {
-                    "marketplace": {
-                        "gallery": [
-                            "https://docs.swissuplabs.com/images/marketplace/module-ajaxlayerednavigation.png"
-                        ],
-                        "links": {
-                            "docs": "https://docs.swissuplabs.com/m2/extensions/ajaxlayerednavigation/",
-                            "changelog": "https://docs.swissuplabs.com/m2/extensions/ajaxlayerednavigation/changelog/"
-                        }
-                    }
-                },
-                "autoload": {
-                    "files": [
-                        "registration.php"
-                    ],
-                    "psr-4": {
-                        "Swissup\\Ajaxlayerednavigation\\": ""
-                    }
-                },
-                "license": [
-                    "OSL-3.0"
-                ],
-                "description": "Advanced catalog filters with ajax and seo support",
-                "keywords": [
-                    "ajaxlayerednavigation",
-                    "filters",
-                    "layered navigation",
-                    "seo layered navigation"
-                ]
-            },
-            "dev-fix/slider-eager-range-load-126": {
-                "name": "swissup/module-ajaxlayerednavigation",
-                "version": "dev-fix/slider-eager-range-load-126",
-                "version_normalized": "dev-fix/slider-eager-range-load-126",
-                "source": {
-                    "type": "git",
-                    "url": "git@github.com:swissup/module-ajaxlayerednavigation.git",
-                    "reference": "1e8dc25df18b138a71674711f77bf5e5c4d172c0"
-                },
-                "require": {
-                    "magento/framework": ">=102.0",
-                    "magento/module-backend": ">=101.0",
-                    "magento/module-catalog": ">=103.0",
-                    "magento/module-catalog-inventory": ">=100.3",
-                    "magento/module-catalog-url-rewrite": ">=100.3",
-                    "magento/module-cms": ">=103.0",
-                    "magento/module-customer": ">=102.0",
-                    "magento/module-directory": ">=100.3",
-                    "magento/module-eav": ">=102.0",
-                    "magento/module-layered-navigation": ">=100.3",
-                    "magento/module-review": ">=100.3",
-                    "magento/module-store": ">=101.0",
-                    "magento/module-swatches": ">=100.3",
-                    "magento/module-theme": ">=101.0",
-                    "magento/module-widget": ">=101.1",
-                    "psr/log": "*",
-                    "swissup/module-core": "^1.12.27",
-                    "swissup/module-rtl": "^1.3.4"
-                },
-                "time": "2026-12-02T15:50:01+00:00",
-                "type": "magento2-module",
-                "extra": {
-                    "marketplace": {
-                        "gallery": [
-                            "https://docs.swissuplabs.com/images/marketplace/module-ajaxlayerednavigation.png"
-                        ],
-                        "links": {
-                            "docs": "https://docs.swissuplabs.com/m2/extensions/ajaxlayerednavigation/",
-                            "changelog": "https://docs.swissuplabs.com/m2/extensions/ajaxlayerednavigation/changelog/"
-                        }
-                    }
-                },
-                "autoload": {
-                    "files": [
-                        "registration.php"
-                    ],
-                    "psr-4": {
-                        "Swissup\\Ajaxlayerednavigation\\": ""
-                    }
-                },
-                "license": [
-                    "OSL-3.0"
-                ],
-                "description": "Advanced catalog filters with ajax and seo support",
-                "keywords": [
-                    "ajaxlayerednavigation",
-                    "filters",
-                    "layered navigation",
-                    "seo layered navigation"
-                ]
-            },
-            "dev-fix/slider-unbounded-id-list-124": {
-                "name": "swissup/module-ajaxlayerednavigation",
-                "version": "dev-fix/slider-unbounded-id-list-124",
-                "version_normalized": "dev-fix/slider-unbounded-id-list-124",
-                "source": {
-                    "type": "git",
-                    "url": "git@github.com:swissup/module-ajaxlayerednavigation.git",
-                    "reference": "15917aed8d702f56c7ba1ca699879a8b778e4650"
-                },
-                "require": {
-                    "magento/framework": ">=102.0",
-                    "magento/module-backend": ">=101.0",
-                    "magento/module-catalog": ">=103.0",
-                    "magento/module-catalog-inventory": ">=100.3",
-                    "magento/module-catalog-url-rewrite": ">=100.3",
-                    "magento/module-cms": ">=103.0",
-                    "magento/module-customer": ">=102.0",
-                    "magento/module-directory": ">=100.3",
-                    "magento/module-eav": ">=102.0",
-                    "magento/module-layered-navigation": ">=100.3",
-                    "magento/module-review": ">=100.3",
-                    "magento/module-store": ">=101.0",
-                    "magento/module-swatches": ">=100.3",
-                    "magento/module-theme": ">=101.0",
-                    "magento/module-widget": ">=101.1",
-                    "psr/log": "*",
-                    "swissup/module-core": "^1.12.27",
-                    "swissup/module-rtl": "^1.3.4"
-                },
-                "time": "2026-12-02T15:34:46+00:00",
-                "type": "magento2-module",
-                "extra": {
-                    "marketplace": {
-                        "gallery": [
-                            "https://docs.swissuplabs.com/images/marketplace/module-ajaxlayerednavigation.png"
-                        ],
-                        "links": {
-                            "docs": "https://docs.swissuplabs.com/m2/extensions/ajaxlayerednavigation/",
-                            "changelog": "https://docs.swissuplabs.com/m2/extensions/ajaxlayerednavigation/changelog/"
-                        }
-                    }
-                },
-                "autoload": {
-                    "files": [
-                        "registration.php"
-                    ],
-                    "psr-4": {
-                        "Swissup\\Ajaxlayerednavigation\\": ""
-                    }
-                },
-                "license": [
-                    "OSL-3.0"
-                ],
-                "description": "Advanced catalog filters with ajax and seo support",
-                "keywords": [
-                    "ajaxlayerednavigation",
-                    "filters",
-                    "layered navigation",
-                    "seo layered navigation"
-                ]
-            },
             "dev-master": {
                 "name": "swissup/module-ajaxlayerednavigation",
                 "version": "dev-master",
@@ -66277,7 +65911,7 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:swissup/module-ajaxlayerednavigation.git",
-                    "reference": "77f405a3a6a0013ca6e7411e080f3cead84e01b3"
+                    "reference": "4d961aa68b26d04c0c17e31adc07306b6bda6f36"
                 },
                 "require": {
                     "magento/framework": ">=102.0",
@@ -66299,7 +65933,7 @@
                     "swissup/module-core": "^1.12.27",
                     "swissup/module-rtl": "^1.3.4"
                 },
-                "time": "2026-11-26T16:08:44+00:00",
+                "time": "2026-12-03T14:16:02+00:00",
                 "default-branch": true,
                 "type": "magento2-module",
                 "extra": {
@@ -100171,14 +99805,14 @@
                     "warmer"
                 ]
             },
-            "dev-fix/cache-id-ambient-state-34": {
+            "dev-fix/cross-origin-guard-fails-open-36": {
                 "name": "swissup/module-cache-warmer",
-                "version": "dev-fix/cache-id-ambient-state-34",
-                "version_normalized": "dev-fix/cache-id-ambient-state-34",
+                "version": "dev-fix/cross-origin-guard-fails-open-36",
+                "version_normalized": "dev-fix/cross-origin-guard-fails-open-36",
                 "source": {
                     "type": "git",
                     "url": "git@github.com:swissup/module-cache-warmer.git",
-                    "reference": "68ae4490141583c37b9905e73abb4af92a33b003"
+                    "reference": "f2209af4b1b425762a0d3685f0f3054dc4e50e33"
                 },
                 "require": {
                     "guzzlehttp/guzzle": "^6.5.8|^7.4.5",
@@ -100200,7 +99834,231 @@
                 "require-dev": {
                     "phpunit/phpunit": "^10.5"
                 },
-                "time": "2026-12-02T15:28:48+00:00",
+                "time": "2026-12-03T09:48:25+00:00",
+                "type": "magento2-module",
+                "autoload": {
+                    "files": [
+                        "registration.php"
+                    ],
+                    "psr-4": {
+                        "Swissup\\CacheWarmer\\": ""
+                    }
+                },
+                "autoload-dev": {
+                    "psr-4": {
+                        "Swissup\\CacheWarmer\\Test\\": "Test/"
+                    }
+                },
+                "license": [
+                    "OSL-3.0"
+                ],
+                "description": "Swissup Cache Warmer module",
+                "keywords": [
+                    "cache",
+                    "cron",
+                    "full page",
+                    "pagespeed",
+                    "warmer"
+                ]
+            },
+            "dev-fix/debug-leaks-basic-auth-35": {
+                "name": "swissup/module-cache-warmer",
+                "version": "dev-fix/debug-leaks-basic-auth-35",
+                "version_normalized": "dev-fix/debug-leaks-basic-auth-35",
+                "source": {
+                    "type": "git",
+                    "url": "git@github.com:swissup/module-cache-warmer.git",
+                    "reference": "7a30f6e8e73666d14369e3e1e87863eb8ec184c5"
+                },
+                "require": {
+                    "guzzlehttp/guzzle": "^6.5.8|^7.4.5",
+                    "guzzlehttp/promises": "^1.5|^2.0",
+                    "laminas/laminas-uri": "^2.9",
+                    "magento/framework": ">=102.0",
+                    "magento/module-backend": ">=101.0",
+                    "magento/module-catalog": ">=103.0",
+                    "magento/module-customer": ">=102.0",
+                    "magento/module-graph-ql": ">=100.3",
+                    "magento/module-page-cache": ">=100.3",
+                    "magento/module-store": ">=101.0",
+                    "magento/module-ui": ">=101.1",
+                    "magento/module-url-rewrite": ">=101.1",
+                    "psr/http-message": "*",
+                    "psr/log": "*",
+                    "swissup/module-core": "^1.12.27"
+                },
+                "require-dev": {
+                    "phpunit/phpunit": "^10.5"
+                },
+                "time": "2026-12-03T09:42:50+00:00",
+                "type": "magento2-module",
+                "autoload": {
+                    "files": [
+                        "registration.php"
+                    ],
+                    "psr-4": {
+                        "Swissup\\CacheWarmer\\": ""
+                    }
+                },
+                "autoload-dev": {
+                    "psr-4": {
+                        "Swissup\\CacheWarmer\\Test\\": "Test/"
+                    }
+                },
+                "license": [
+                    "OSL-3.0"
+                ],
+                "description": "Swissup Cache Warmer module",
+                "keywords": [
+                    "cache",
+                    "cron",
+                    "full page",
+                    "pagespeed",
+                    "warmer"
+                ]
+            },
+            "dev-fix/error-responses-counted-as-warmed-37": {
+                "name": "swissup/module-cache-warmer",
+                "version": "dev-fix/error-responses-counted-as-warmed-37",
+                "version_normalized": "dev-fix/error-responses-counted-as-warmed-37",
+                "source": {
+                    "type": "git",
+                    "url": "git@github.com:swissup/module-cache-warmer.git",
+                    "reference": "f4d50d6858b36038edba12c41ba69ac9f034138a"
+                },
+                "require": {
+                    "guzzlehttp/guzzle": "^6.5.8|^7.4.5",
+                    "guzzlehttp/promises": "^1.5|^2.0",
+                    "laminas/laminas-uri": "^2.9",
+                    "magento/framework": ">=102.0",
+                    "magento/module-backend": ">=101.0",
+                    "magento/module-catalog": ">=103.0",
+                    "magento/module-customer": ">=102.0",
+                    "magento/module-graph-ql": ">=100.3",
+                    "magento/module-page-cache": ">=100.3",
+                    "magento/module-store": ">=101.0",
+                    "magento/module-ui": ">=101.1",
+                    "magento/module-url-rewrite": ">=101.1",
+                    "psr/http-message": "*",
+                    "psr/log": "*",
+                    "swissup/module-core": "^1.12.27"
+                },
+                "require-dev": {
+                    "phpunit/phpunit": "^10.5"
+                },
+                "time": "2026-12-03T09:55:49+00:00",
+                "type": "magento2-module",
+                "autoload": {
+                    "files": [
+                        "registration.php"
+                    ],
+                    "psr-4": {
+                        "Swissup\\CacheWarmer\\": ""
+                    }
+                },
+                "autoload-dev": {
+                    "psr-4": {
+                        "Swissup\\CacheWarmer\\Test\\": "Test/"
+                    }
+                },
+                "license": [
+                    "OSL-3.0"
+                ],
+                "description": "Swissup Cache Warmer module",
+                "keywords": [
+                    "cache",
+                    "cron",
+                    "full page",
+                    "pagespeed",
+                    "warmer"
+                ]
+            },
+            "dev-fix/load-log-lifetime-bound-39": {
+                "name": "swissup/module-cache-warmer",
+                "version": "dev-fix/load-log-lifetime-bound-39",
+                "version_normalized": "dev-fix/load-log-lifetime-bound-39",
+                "source": {
+                    "type": "git",
+                    "url": "git@github.com:swissup/module-cache-warmer.git",
+                    "reference": "38efcc0e580936dbb926100ba81b3e634cf67a7d"
+                },
+                "require": {
+                    "guzzlehttp/guzzle": "^6.5.8|^7.4.5",
+                    "guzzlehttp/promises": "^1.5|^2.0",
+                    "laminas/laminas-uri": "^2.9",
+                    "magento/framework": ">=102.0",
+                    "magento/module-backend": ">=101.0",
+                    "magento/module-catalog": ">=103.0",
+                    "magento/module-customer": ">=102.0",
+                    "magento/module-graph-ql": ">=100.3",
+                    "magento/module-page-cache": ">=100.3",
+                    "magento/module-store": ">=101.0",
+                    "magento/module-ui": ">=101.1",
+                    "magento/module-url-rewrite": ">=101.1",
+                    "psr/http-message": "*",
+                    "psr/log": "*",
+                    "swissup/module-core": "^1.12.27"
+                },
+                "require-dev": {
+                    "phpunit/phpunit": "^10.5"
+                },
+                "time": "2026-12-03T08:56:43+00:00",
+                "type": "magento2-module",
+                "autoload": {
+                    "files": [
+                        "registration.php"
+                    ],
+                    "psr-4": {
+                        "Swissup\\CacheWarmer\\": ""
+                    }
+                },
+                "autoload-dev": {
+                    "psr-4": {
+                        "Swissup\\CacheWarmer\\Test\\": "Test/"
+                    }
+                },
+                "license": [
+                    "OSL-3.0"
+                ],
+                "description": "Swissup Cache Warmer module",
+                "keywords": [
+                    "cache",
+                    "cron",
+                    "full page",
+                    "pagespeed",
+                    "warmer"
+                ]
+            },
+            "dev-fix/timeout-removes-the-brake-38": {
+                "name": "swissup/module-cache-warmer",
+                "version": "dev-fix/timeout-removes-the-brake-38",
+                "version_normalized": "dev-fix/timeout-removes-the-brake-38",
+                "source": {
+                    "type": "git",
+                    "url": "git@github.com:swissup/module-cache-warmer.git",
+                    "reference": "9b91867dfca5e7fda990127a446aa17aea259a0d"
+                },
+                "require": {
+                    "guzzlehttp/guzzle": "^6.5.8|^7.4.5",
+                    "guzzlehttp/promises": "^1.5|^2.0",
+                    "laminas/laminas-uri": "^2.9",
+                    "magento/framework": ">=102.0",
+                    "magento/module-backend": ">=101.0",
+                    "magento/module-catalog": ">=103.0",
+                    "magento/module-customer": ">=102.0",
+                    "magento/module-graph-ql": ">=100.3",
+                    "magento/module-page-cache": ">=100.3",
+                    "magento/module-store": ">=101.0",
+                    "magento/module-ui": ">=101.1",
+                    "magento/module-url-rewrite": ">=101.1",
+                    "psr/http-message": "*",
+                    "psr/log": "*",
+                    "swissup/module-core": "^1.12.27"
+                },
+                "require-dev": {
+                    "phpunit/phpunit": "^10.5"
+                },
+                "time": "2026-12-03T13:03:34+00:00",
                 "type": "magento2-module",
                 "autoload": {
                     "files": [
@@ -100234,7 +100092,7 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:swissup/module-cache-warmer.git",
-                    "reference": "fb98271b16abb644cf0a9c6323c976b479085f23"
+                    "reference": "764c567cd570cd63711109779116f45613ef1baf"
                 },
                 "require": {
                     "guzzlehttp/guzzle": "^6.5.8|^7.4.5",
@@ -100256,7 +100114,7 @@
                 "require-dev": {
                     "phpunit/phpunit": "^10.5"
                 },
-                "time": "2026-12-02T09:18:30+00:00",
+                "time": "2026-12-02T15:28:48+00:00",
                 "default-branch": true,
                 "type": "magento2-module",
                 "autoload": {
@@ -204420,13 +204278,13 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:swissup/module-rich-snippets.git",
-                    "reference": "e1462ef982edd728747dc73d72fa2c4d1febeecf"
+                    "reference": "899f79ffd797ce9ac20219b48ef2c79fb0020a80"
                 },
                 "require": {
                     "php": "^8.1",
                     "swissup/module-seo-core": "^1.3.10"
                 },
-                "time": "2026-11-09T22:29:42+00:00",
+                "time": "2026-12-03T22:55:09+00:00",
                 "default-branch": true,
                 "type": "magento2-module",
                 "extra": {

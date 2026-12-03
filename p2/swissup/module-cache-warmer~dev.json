@@ -3,12 +3,12 @@
         "swissup/module-cache-warmer": [
             {
                 "name": "swissup/module-cache-warmer",
-                "version": "dev-fix/cache-id-ambient-state-34",
-                "version_normalized": "dev-fix/cache-id-ambient-state-34",
+                "version": "dev-fix/cross-origin-guard-fails-open-36",
+                "version_normalized": "dev-fix/cross-origin-guard-fails-open-36",
                 "source": {
                     "type": "git",
                     "url": "git@github.com:swissup/module-cache-warmer.git",
-                    "reference": "68ae4490141583c37b9905e73abb4af92a33b003"
+                    "reference": "f2209af4b1b425762a0d3685f0f3054dc4e50e33"
                 },
                 "require": {
                     "guzzlehttp/guzzle": "^6.5.8|^7.4.5",
@@ -30,7 +30,231 @@
                 "require-dev": {
                     "phpunit/phpunit": "^10.5"
                 },
-                "time": "2026-12-02T15:28:48+00:00",
+                "time": "2026-12-03T09:48:25+00:00",
+                "type": "magento2-module",
+                "autoload": {
+                    "files": [
+                        "registration.php"
+                    ],
+                    "psr-4": {
+                        "Swissup\\CacheWarmer\\": ""
+                    }
+                },
+                "autoload-dev": {
+                    "psr-4": {
+                        "Swissup\\CacheWarmer\\Test\\": "Test/"
+                    }
+                },
+                "license": [
+                    "OSL-3.0"
+                ],
+                "description": "Swissup Cache Warmer module",
+                "keywords": [
+                    "cache",
+                    "cron",
+                    "full page",
+                    "pagespeed",
+                    "warmer"
+                ]
+            },
+            {
+                "name": "swissup/module-cache-warmer",
+                "version": "dev-fix/debug-leaks-basic-auth-35",
+                "version_normalized": "dev-fix/debug-leaks-basic-auth-35",
+                "source": {
+                    "type": "git",
+                    "url": "git@github.com:swissup/module-cache-warmer.git",
+                    "reference": "7a30f6e8e73666d14369e3e1e87863eb8ec184c5"
+                },
+                "require": {
+                    "guzzlehttp/guzzle": "^6.5.8|^7.4.5",
+                    "guzzlehttp/promises": "^1.5|^2.0",
+                    "laminas/laminas-uri": "^2.9",
+                    "magento/framework": ">=102.0",
+                    "magento/module-backend": ">=101.0",
+                    "magento/module-catalog": ">=103.0",
+                    "magento/module-customer": ">=102.0",
+                    "magento/module-graph-ql": ">=100.3",
+                    "magento/module-page-cache": ">=100.3",
+                    "magento/module-store": ">=101.0",
+                    "magento/module-ui": ">=101.1",
+                    "magento/module-url-rewrite": ">=101.1",
+                    "psr/http-message": "*",
+                    "psr/log": "*",
+                    "swissup/module-core": "^1.12.27"
+                },
+                "require-dev": {
+                    "phpunit/phpunit": "^10.5"
+                },
+                "time": "2026-12-03T09:42:50+00:00",
+                "type": "magento2-module",
+                "autoload": {
+                    "files": [
+                        "registration.php"
+                    ],
+                    "psr-4": {
+                        "Swissup\\CacheWarmer\\": ""
+                    }
+                },
+                "autoload-dev": {
+                    "psr-4": {
+                        "Swissup\\CacheWarmer\\Test\\": "Test/"
+                    }
+                },
+                "license": [
+                    "OSL-3.0"
+                ],
+                "description": "Swissup Cache Warmer module",
+                "keywords": [
+                    "cache",
+                    "cron",
+                    "full page",
+                    "pagespeed",
+                    "warmer"
+                ]
+            },
+            {
+                "name": "swissup/module-cache-warmer",
+                "version": "dev-fix/error-responses-counted-as-warmed-37",
+                "version_normalized": "dev-fix/error-responses-counted-as-warmed-37",
+                "source": {
+                    "type": "git",
+                    "url": "git@github.com:swissup/module-cache-warmer.git",
+                    "reference": "f4d50d6858b36038edba12c41ba69ac9f034138a"
+                },
+                "require": {
+                    "guzzlehttp/guzzle": "^6.5.8|^7.4.5",
+                    "guzzlehttp/promises": "^1.5|^2.0",
+                    "laminas/laminas-uri": "^2.9",
+                    "magento/framework": ">=102.0",
+                    "magento/module-backend": ">=101.0",
+                    "magento/module-catalog": ">=103.0",
+                    "magento/module-customer": ">=102.0",
+                    "magento/module-graph-ql": ">=100.3",
+                    "magento/module-page-cache": ">=100.3",
+                    "magento/module-store": ">=101.0",
+                    "magento/module-ui": ">=101.1",
+                    "magento/module-url-rewrite": ">=101.1",
+                    "psr/http-message": "*",
+                    "psr/log": "*",
+                    "swissup/module-core": "^1.12.27"
+                },
+                "require-dev": {
+                    "phpunit/phpunit": "^10.5"
+                },
+                "time": "2026-12-03T09:55:49+00:00",
+                "type": "magento2-module",
+                "autoload": {
+                    "files": [
+                        "registration.php"
+                    ],
+                    "psr-4": {
+                        "Swissup\\CacheWarmer\\": ""
+                    }
+                },
+                "autoload-dev": {
+                    "psr-4": {
+                        "Swissup\\CacheWarmer\\Test\\": "Test/"
+                    }
+                },
+                "license": [
+                    "OSL-3.0"
+                ],
+                "description": "Swissup Cache Warmer module",
+                "keywords": [
+                    "cache",
+                    "cron",
+                    "full page",
+                    "pagespeed",
+                    "warmer"
+                ]
+            },
+            {
+                "name": "swissup/module-cache-warmer",
+                "version": "dev-fix/load-log-lifetime-bound-39",
+                "version_normalized": "dev-fix/load-log-lifetime-bound-39",
+                "source": {
+                    "type": "git",
+                    "url": "git@github.com:swissup/module-cache-warmer.git",
+                    "reference": "38efcc0e580936dbb926100ba81b3e634cf67a7d"
+                },
+                "require": {
+                    "guzzlehttp/guzzle": "^6.5.8|^7.4.5",
+                    "guzzlehttp/promises": "^1.5|^2.0",
+                    "laminas/laminas-uri": "^2.9",
+                    "magento/framework": ">=102.0",
+                    "magento/module-backend": ">=101.0",
+                    "magento/module-catalog": ">=103.0",
+                    "magento/module-customer": ">=102.0",
+                    "magento/module-graph-ql": ">=100.3",
+                    "magento/module-page-cache": ">=100.3",
+                    "magento/module-store": ">=101.0",
+                    "magento/module-ui": ">=101.1",
+                    "magento/module-url-rewrite": ">=101.1",
+                    "psr/http-message": "*",
+                    "psr/log": "*",
+                    "swissup/module-core": "^1.12.27"
+                },
+                "require-dev": {
+                    "phpunit/phpunit": "^10.5"
+                },
+                "time": "2026-12-03T08:56:43+00:00",
+                "type": "magento2-module",
+                "autoload": {
+                    "files": [
+                        "registration.php"
+                    ],
+                    "psr-4": {
+                        "Swissup\\CacheWarmer\\": ""
+                    }
+                },
+                "autoload-dev": {
+                    "psr-4": {
+                        "Swissup\\CacheWarmer\\Test\\": "Test/"
+                    }
+                },
+                "license": [
+                    "OSL-3.0"
+                ],
+                "description": "Swissup Cache Warmer module",
+                "keywords": [
+                    "cache",
+                    "cron",
+                    "full page",
+                    "pagespeed",
+                    "warmer"
+                ]
+            },
+            {
+                "name": "swissup/module-cache-warmer",
+                "version": "dev-fix/timeout-removes-the-brake-38",
+                "version_normalized": "dev-fix/timeout-removes-the-brake-38",
+                "source": {
+                    "type": "git",
+                    "url": "git@github.com:swissup/module-cache-warmer.git",
+                    "reference": "9b91867dfca5e7fda990127a446aa17aea259a0d"
+                },
+                "require": {
+                    "guzzlehttp/guzzle": "^6.5.8|^7.4.5",
+                    "guzzlehttp/promises": "^1.5|^2.0",
+                    "laminas/laminas-uri": "^2.9",
+                    "magento/framework": ">=102.0",
+                    "magento/module-backend": ">=101.0",
+                    "magento/module-catalog": ">=103.0",
+                    "magento/module-customer": ">=102.0",
+                    "magento/module-graph-ql": ">=100.3",
+                    "magento/module-page-cache": ">=100.3",
+                    "magento/module-store": ">=101.0",
+                    "magento/module-ui": ">=101.1",
+                    "magento/module-url-rewrite": ">=101.1",
+                    "psr/http-message": "*",
+                    "psr/log": "*",
+                    "swissup/module-core": "^1.12.27"
+                },
+                "require-dev": {
+                    "phpunit/phpunit": "^10.5"
+                },
+                "time": "2026-12-03T13:03:34+00:00",
                 "type": "magento2-module",
                 "autoload": {
                     "files": [
@@ -64,7 +288,7 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:swissup/module-cache-warmer.git",
-                    "reference": "fb98271b16abb644cf0a9c6323c976b479085f23"
+                    "reference": "764c567cd570cd63711109779116f45613ef1baf"
                 },
                 "require": {
                     "guzzlehttp/guzzle": "^6.5.8|^7.4.5",
@@ -86,7 +310,7 @@
                 "require-dev": {
                     "phpunit/phpunit": "^10.5"
                 },
-                "time": "2026-12-02T09:18:30+00:00",
+                "time": "2026-12-02T15:28:48+00:00",
                 "default-branch": true,
                 "type": "magento2-module",
                 "autoload": {

@@ -46,13 +46,16 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:swissup/module-rich-snippets.git",
-                    "reference": "7206a7da78237fed3242b78cb6bc9c83b3a56fed"
+                    "reference": "c4d1359e44b5482b380e87001089a16dc821016f"
                 },
                 "require": {
                     "php": "^8.1",
                     "swissup/module-seo-core": "^1.3.10"
                 },
-                "time": "2026-12-04T22:40:42+00:00",
+                "suggest": {
+                    "swissup/module-codemirror": "Syntax highlighting of structured data preview in admin"
+                },
+                "time": "2026-12-07T23:26:10+00:00",
                 "default-branch": true,
                 "type": "magento2-module",
                 "extra": {

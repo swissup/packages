@@ -48049,6 +48049,67 @@
                 "description": "Product image hover gallery for Magento 2"
             }
         },
+        "swissup/hyva-ajaxlayerednavigation": {
+            "1.0.0": {
+                "name": "swissup/hyva-ajaxlayerednavigation",
+                "version": "1.0.0",
+                "version_normalized": "1.0.0.0",
+                "source": {
+                    "type": "git",
+                    "url": "git@github.com:swissup/hyva-ajaxlayerednavigation.git",
+                    "reference": "f6ebc60fc855918e5d1b03ba79cd298a7fdfed23"
+                },
+                "require": {
+                    "hyva-themes/magento2-compat-module-fallback": ">=1.1.2",
+                    "hyva-themes/magento2-theme-module": "^1.3",
+                    "swissup/module-ajaxlayerednavigation": "^1.6"
+                },
+                "time": "2026-12-11T15:09:01+00:00",
+                "type": "magento2-module",
+                "autoload": {
+                    "files": [
+                        "registration.php"
+                    ],
+                    "psr-4": {
+                        "Swissup\\HyvaAjaxlayerednavigation\\": ""
+                    }
+                },
+                "license": [
+                    "OSL-3.0"
+                ],
+                "description": "Hyvä compatibility module for Swissup Ajax Layered Navigation"
+            },
+            "dev-master": {
+                "name": "swissup/hyva-ajaxlayerednavigation",
+                "version": "dev-master",
+                "version_normalized": "dev-master",
+                "source": {
+                    "type": "git",
+                    "url": "git@github.com:swissup/hyva-ajaxlayerednavigation.git",
+                    "reference": "f6ebc60fc855918e5d1b03ba79cd298a7fdfed23"
+                },
+                "require": {
+                    "hyva-themes/magento2-compat-module-fallback": ">=1.1.2",
+                    "hyva-themes/magento2-theme-module": "^1.3",
+                    "swissup/module-ajaxlayerednavigation": "^1.6"
+                },
+                "time": "2026-12-11T15:09:01+00:00",
+                "default-branch": true,
+                "type": "magento2-module",
+                "autoload": {
+                    "files": [
+                        "registration.php"
+                    ],
+                    "psr-4": {
+                        "Swissup\\HyvaAjaxlayerednavigation\\": ""
+                    }
+                },
+                "license": [
+                    "OSL-3.0"
+                ],
+                "description": "Hyvä compatibility module for Swissup Ajax Layered Navigation"
+            }
+        },
         "swissup/hyva-ajaxsearch": {
             "1.0.0": {
                 "name": "swissup/hyva-ajaxsearch",
@@ -298642,14 +298703,14 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:swissup/theme-frontend-argentohyva-chic.git",
-                    "reference": "2b4c370e6ac56b514372c2d69c32e840396937cd"
+                    "reference": "c95d203b7b0305f90e5d6f6b804d0fd22c5535a0"
                 },
                 "require": {
                     "swissup/module-argento-hyva": "^1.2.6",
                     "swissup/module-image": "^1.0.0",
                     "swissup/theme-frontend-argentohyva-blank": "^1.2.1"
                 },
-                "time": "2026-12-01T21:21:33+00:00",
+                "time": "2026-12-12T11:07:40+00:00",
                 "default-branch": true,
                 "type": "magento2-theme",
                 "autoload": {
@@ -299033,12 +299094,12 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:swissup/theme-frontend-argentohyva-stripes.git",
-                    "reference": "635780a1e60bd138b82dd8b611cd111953f4244c"
+                    "reference": "bc56093b1bbb5dfb0ecd6a306766c7d13d9d31cd"
                 },
                 "require": {
                     "swissup/module-image": "^1.0.0"
                 },
-                "time": "2026-12-01T21:21:51+00:00",
+                "time": "2026-12-12T11:07:16+00:00",
                 "default-branch": true,
                 "type": "magento2-theme",
                 "autoload": {

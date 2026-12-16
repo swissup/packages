@@ -3,6 +3,33 @@
         "swissup/module-abandoned-cart": [
             {
                 "name": "swissup/module-abandoned-cart",
+                "version": "dev-feature/revenue-recovery-dashboard",
+                "version_normalized": "dev-feature/revenue-recovery-dashboard",
+                "source": {
+                    "type": "git",
+                    "url": "git@github.com:swissup/module-abandoned-cart.git",
+                    "reference": "10914969e69517e0d9cc4e4169e621cf54831a53"
+                },
+                "require": {
+                    "swissup/module-core": "^1.12.27"
+                },
+                "time": "2026-12-16T16:36:27+00:00",
+                "type": "magento2-module",
+                "autoload": {
+                    "files": [
+                        "registration.php"
+                    ],
+                    "psr-4": {
+                        "Swissup\\AbandonedCart\\": ""
+                    }
+                },
+                "license": [
+                    "OSL-3.0"
+                ],
+                "description": "Manage abandoned carts and send reminder emails"
+            },
+            {
+                "name": "swissup/module-abandoned-cart",
                 "version": "dev-master",
                 "version_normalized": "dev-master",
                 "source": {

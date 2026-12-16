@@ -215987,6 +215987,45 @@
                     "seo urls"
                 ]
             },
+            "1.5.57": {
+                "name": "swissup/module-seo-urls",
+                "version": "1.5.57",
+                "version_normalized": "1.5.57.0",
+                "source": {
+                    "type": "git",
+                    "url": "git@github.com:swissup/module-seo-urls.git",
+                    "reference": "f7fb86b4311c24517df8fd30eee51413c7452079"
+                },
+                "require": {
+                    "swissup/module-seo-core": "^1.3.10"
+                },
+                "time": "2026-12-16T22:53:32+00:00",
+                "type": "magento2-module",
+                "extra": {
+                    "swissup": {
+                        "links": {
+                            "docs": "http://docs.swissuplabs.com/m2/extensions/seo-urls/",
+                            "changelog": "http://docs.swissuplabs.com/m2/extensions/seo-urls/changelog/"
+                        }
+                    }
+                },
+                "autoload": {
+                    "files": [
+                        "registration.php"
+                    ],
+                    "psr-4": {
+                        "Swissup\\SeoUrls\\": ""
+                    }
+                },
+                "license": [
+                    "OSL-3.0"
+                ],
+                "description": "Improved Magento 2 urls",
+                "keywords": [
+                    "better urls",
+                    "seo urls"
+                ]
+            },
             "1.5.6": {
                 "name": "swissup/module-seo-urls",
                 "version": "1.5.6",
@@ -216189,12 +216228,12 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:swissup/module-seo-urls.git",
-                    "reference": "e86fcc0026f124291147e9d28032697670807e5e"
+                    "reference": "f7fb86b4311c24517df8fd30eee51413c7452079"
                 },
                 "require": {
                     "swissup/module-seo-core": "^1.3.10"
                 },
-                "time": "2026-11-27T11:04:48+00:00",
+                "time": "2026-12-16T22:53:32+00:00",
                 "default-branch": true,
                 "type": "magento2-module",
                 "extra": {

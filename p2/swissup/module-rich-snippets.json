@@ -2726,6 +2726,48 @@
                     "OSL-3.0"
                 ],
                 "description": "Structured data markup for Google's crawlers"
+            },
+            {
+                "name": "swissup/module-rich-snippets",
+                "version": "1.9.0",
+                "version_normalized": "1.9.0.0",
+                "source": {
+                    "type": "git",
+                    "url": "git@github.com:swissup/module-rich-snippets.git",
+                    "reference": "91d93dae54308d3f8e4a0c140cc1c700328f9ee8"
+                },
+                "require": {
+                    "php": "^8.1",
+                    "swissup/module-seo-core": "^1.3.10"
+                },
+                "suggest": {
+                    "swissup/module-codemirror": "Syntax highlighting of structured data preview in admin"
+                },
+                "time": "2026-12-16T22:53:37+00:00",
+                "type": "magento2-module",
+                "extra": {
+                    "marketplace": {
+                        "gallery": [
+                            "https://docs.swissuplabs.com/images/marketplace/module-richsnippets.png"
+                        ],
+                        "links": {
+                            "docs": "https://docs.swissuplabs.com/m2/extensions/richsnippets/",
+                            "changelog": "https://docs.swissuplabs.com/m2/extensions/richsnippets/changelog/"
+                        }
+                    }
+                },
+                "autoload": {
+                    "files": [
+                        "registration.php"
+                    ],
+                    "psr-4": {
+                        "Swissup\\RichSnippets\\": ""
+                    }
+                },
+                "license": [
+                    "OSL-3.0"
+                ],
+                "description": "Structured data markup for Google's crawlers"
             }
         ]
     }

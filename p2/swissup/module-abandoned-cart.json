@@ -567,6 +567,34 @@
                     "OSL-3.0"
                 ],
                 "description": "Manage abandoned carts and send reminder emails"
+            },
+            {
+                "name": "swissup/module-abandoned-cart",
+                "version": "1.2.2",
+                "version_normalized": "1.2.2.0",
+                "source": {
+                    "type": "git",
+                    "url": "git@github.com:swissup/module-abandoned-cart.git",
+                    "reference": "8bf8d4bf808a94b0c9279296d6aa5f056998f2e6"
+                },
+                "require": {
+                    "php": ">=8.1",
+                    "swissup/module-core": "^1.12.27"
+                },
+                "time": "2026-12-18T09:55:28+00:00",
+                "type": "magento2-module",
+                "autoload": {
+                    "files": [
+                        "registration.php"
+                    ],
+                    "psr-4": {
+                        "Swissup\\AbandonedCart\\": ""
+                    }
+                },
+                "license": [
+                    "OSL-3.0"
+                ],
+                "description": "Manage abandoned carts and send reminder emails"
             }
         ]
     }

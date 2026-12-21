@@ -1811,6 +1811,62 @@
             },
             {
                 "name": "swissup/module-cache-warmer",
+                "version": "1.0.44",
+                "version_normalized": "1.0.44.0",
+                "source": {
+                    "type": "git",
+                    "url": "git@github.com:swissup/module-cache-warmer.git",
+                    "reference": "964e6fc6e9f1cbe878ca228c320136bc2f2e6ecb"
+                },
+                "require": {
+                    "guzzlehttp/guzzle": "^6.5.8|^7.4.5",
+                    "guzzlehttp/promises": "^1.5|^2.0",
+                    "laminas/laminas-uri": "^2.9",
+                    "magento/framework": ">=102.0",
+                    "magento/module-backend": ">=101.0",
+                    "magento/module-catalog": ">=103.0",
+                    "magento/module-customer": ">=102.0",
+                    "magento/module-graph-ql": ">=100.3",
+                    "magento/module-page-cache": ">=100.3",
+                    "magento/module-store": ">=101.0",
+                    "magento/module-ui": ">=101.1",
+                    "magento/module-url-rewrite": ">=101.1",
+                    "psr/http-message": "*",
+                    "psr/log": "*",
+                    "swissup/module-core": "^1.12.27"
+                },
+                "require-dev": {
+                    "phpunit/phpunit": "^10.5"
+                },
+                "time": "2026-12-21T09:51:54+00:00",
+                "type": "magento2-module",
+                "autoload": {
+                    "files": [
+                        "registration.php"
+                    ],
+                    "psr-4": {
+                        "Swissup\\CacheWarmer\\": ""
+                    }
+                },
+                "autoload-dev": {
+                    "psr-4": {
+                        "Swissup\\CacheWarmer\\Test\\": "Test/"
+                    }
+                },
+                "license": [
+                    "OSL-3.0"
+                ],
+                "description": "Swissup Cache Warmer module",
+                "keywords": [
+                    "cache",
+                    "cron",
+                    "full page",
+                    "pagespeed",
+                    "warmer"
+                ]
+            },
+            {
+                "name": "swissup/module-cache-warmer",
                 "version": "1.0.5",
                 "version_normalized": "1.0.5.0",
                 "source": {

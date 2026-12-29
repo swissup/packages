@@ -74253,61 +74253,6 @@
                 ],
                 "description": "Ajax functionality for Add to Cart, Add to Compare, and Add to Wishlist actions"
             },
-            "dev-docs/codebase-map-skill": {
-                "name": "swissup/module-ajaxpro",
-                "version": "dev-docs/codebase-map-skill",
-                "version_normalized": "dev-docs/codebase-map-skill",
-                "source": {
-                    "type": "git",
-                    "url": "git@github.com:swissup/module-ajaxpro.git",
-                    "reference": "f789d40db84d24ca3fccc84b3792c68496c081ff"
-                },
-                "require": {
-                    "ext-json": "*",
-                    "magento/framework": ">=102.0",
-                    "magento/module-backend": ">=101.0",
-                    "magento/module-catalog": ">=103.0",
-                    "magento/module-checkout": ">=100.3",
-                    "magento/module-configurable-product": ">=100.3",
-                    "magento/module-customer": ">=102.0",
-                    "magento/module-store": ">=101.0",
-                    "magento/module-swatches": ">=100.3",
-                    "magento/module-tax": ">=100.3",
-                    "swissup/module-core": "^1.12.27",
-                    "swissup/module-suggestpage": "^1.2.15"
-                },
-                "time": "2026-12-29T09:46:40+00:00",
-                "type": "magento2-module",
-                "extra": {
-                    "swissup": {
-                        "links": {
-                            "docs": "http://docs.swissuplabs.com/m2/extensions/ajaxpro/",
-                            "changelog": "http://docs.swissuplabs.com/m2/extensions/ajaxpro/changelog/"
-                        }
-                    },
-                    "marketplace": {
-                        "gallery": [
-                            "https://docs.swissuplabs.com/images/marketplace/module-ajaxpro.png"
-                        ],
-                        "links": {
-                            "docs": "https://docs.swissuplabs.com/m2/extensions/ajaxpro/",
-                            "changelog": "https://docs.swissuplabs.com/m2/extensions/ajaxpro/changelog/"
-                        }
-                    }
-                },
-                "autoload": {
-                    "files": [
-                        "registration.php"
-                    ],
-                    "psr-4": {
-                        "Swissup\\Ajaxpro\\": ""
-                    }
-                },
-                "license": [
-                    "OSL-3.0"
-                ],
-                "description": "Ajax functionality for Add to Cart, Add to Compare, and Add to Wishlist actions"
-            },
             "dev-master": {
                 "name": "swissup/module-ajaxpro",
                 "version": "dev-master",
@@ -91595,75 +91540,6 @@
                     "questions"
                 ]
             },
-            "dev-docs/codebase-map-skill": {
-                "name": "swissup/module-askit",
-                "version": "dev-docs/codebase-map-skill",
-                "version_normalized": "dev-docs/codebase-map-skill",
-                "source": {
-                    "type": "git",
-                    "url": "git@github.com:swissup/module-askit.git",
-                    "reference": "1d2e384514de32a2f8ff4014dc826eba3813b44a"
-                },
-                "require": {
-                    "magento/framework": ">=102.0",
-                    "magento/module-backend": ">=101.0",
-                    "magento/module-captcha": ">=100.3",
-                    "magento/module-catalog": ">=103.0",
-                    "magento/module-cms": ">=103.0",
-                    "magento/module-contact": ">=100.3",
-                    "magento/module-customer": ">=102.0",
-                    "magento/module-directory": ">=100.3",
-                    "magento/module-graph-ql": ">=100.3",
-                    "magento/module-store": ">=101.0",
-                    "magento/module-theme": ">=101.0",
-                    "magento/module-ui": ">=101.1",
-                    "magento/module-url-rewrite": ">=101.1",
-                    "magento/module-user": ">=101.1",
-                    "magento/module-widget": ">=101.1",
-                    "psr/log": "*",
-                    "swissup/module-core": "^1.12.27"
-                },
-                "time": "2026-12-29T09:46:40+00:00",
-                "type": "magento2-module",
-                "extra": {
-                    "swissup": {
-                        "links": {
-                            "docs": "http://docs.swissuplabs.com/m2/extensions/askit/",
-                            "changelog": "http://docs.swissuplabs.com/m2/extensions/askit/changelog/",
-                            "store": "https://swissuplabs.com/product-question-extension-for-magento-2.html"
-                        }
-                    },
-                    "marketplace": {
-                        "gallery": [
-                            "https://docs.swissuplabs.com/images/marketplace/module-askit.png"
-                        ],
-                        "links": {
-                            "docs": "https://docs.swissuplabs.com/m2/extensions/askit/",
-                            "changelog": "https://docs.swissuplabs.com/m2/extensions/askit/changelog/"
-                        }
-                    }
-                },
-                "autoload": {
-                    "files": [
-                        "registration.php"
-                    ],
-                    "psr-4": {
-                        "Swissup\\Askit\\": ""
-                    }
-                },
-                "license": [
-                    "OSL-3.0"
-                ],
-                "description": "Product, Category, Cms Page questions and comments",
-                "keywords": [
-                    "answers",
-                    "comments",
-                    "faq",
-                    "page comments",
-                    "product questions",
-                    "questions"
-                ]
-            },
             "dev-fix/issue-71-locale-csv": {
                 "name": "swissup/module-askit",
                 "version": "dev-fix/issue-71-locale-csv",
@@ -101929,7 +101805,7 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:swissup/module-cache-warmer.git",
-                    "reference": "c54eced91aefc48fe93227048ff7322053711e67"
+                    "reference": "793cd0fcc0f1e49d90cdb0d4fb1b5313edd886be"
                 },
                 "require": {
                     "guzzlehttp/guzzle": "^6.5.8|^7.4.5",
@@ -101951,7 +101827,7 @@
                 "require-dev": {
                     "phpunit/phpunit": "^10.5"
                 },
-                "time": "2026-12-24T13:32:15+00:00",
+                "time": "2026-12-29T10:38:55+00:00",
                 "default-branch": true,
                 "type": "magento2-module",
                 "autoload": {
@@ -156117,70 +155993,6 @@
                     "helpdesk"
                 ]
             },
-            "dev-docs/codebase-map-skill": {
-                "name": "swissup/module-helpdesk",
-                "version": "dev-docs/codebase-map-skill",
-                "version_normalized": "dev-docs/codebase-map-skill",
-                "source": {
-                    "type": "git",
-                    "url": "git@github.com:swissup/module-helpdesk.git",
-                    "reference": "1212e5c3c6c6e30fb89263e56cb2dd777d68a94a"
-                },
-                "require": {
-                    "ext-pcre": "*",
-                    "html2text/html2text": "^4.2",
-                    "league/html-to-markdown": "^5.2.7",
-                    "magento/framework": ">=102.0.5",
-                    "magento/module-backend": ">=101.0",
-                    "magento/module-captcha": ">=100.3",
-                    "magento/module-cms": ">=103.0",
-                    "magento/module-contact": ">=100.3",
-                    "magento/module-customer": ">=102.0",
-                    "magento/module-email": ">=101.0",
-                    "magento/module-media-storage": ">=100.3",
-                    "magento/module-sales": ">=102.0",
-                    "magento/module-store": ">=101.0",
-                    "magento/module-theme": ">=101.0",
-                    "magento/module-ui": ">=101.1",
-                    "magento/module-user": ">=101.1",
-                    "php": "^8.1",
-                    "psr/log": "*",
-                    "swissup/module-core": "^1.12.27",
-                    "swissup/module-oauth2-client": "^1.0.6"
-                },
-                "suggest": {
-                    "laminas/laminas-mail": "^2.20 - required to receive e-mails (POP3/IMAP) on Magento 2.4.8+, which no longer ships it. Supports PHP up to 8.3.",
-                    "oroinc/laminas-mail": "PHP 8.4 fork of laminas/laminas-mail. Add {\"replace\": {\"laminas/laminas-mail\": \"*\"}} to the root composer.json when using it."
-                },
-                "time": "2026-12-24T08:52:10+00:00",
-                "type": "magento2-module",
-                "extra": {
-                    "marketplace": {
-                        "gallery": [
-                            "https://docs.swissuplabs.com/images/marketplace/module-helpdesk.png"
-                        ],
-                        "links": {
-                            "docs": "https://docs.swissuplabs.com/m2/extensions/helpdesk/",
-                            "changelog": "https://docs.swissuplabs.com/m2/extensions/helpdesk/changelog/"
-                        }
-                    }
-                },
-                "autoload": {
-                    "files": [
-                        "registration.php"
-                    ],
-                    "psr-4": {
-                        "Swissup\\Helpdesk\\": ""
-                    }
-                },
-                "license": [
-                    "OSL-3.0"
-                ],
-                "description": "Swissup Helpdesk module",
-                "keywords": [
-                    "helpdesk"
-                ]
-            },
             "dev-master": {
                 "name": "swissup/module-helpdesk",
                 "version": "dev-master",
@@ -167502,7 +167314,7 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:swissup/module-knowledge-base.git",
-                    "reference": "ca52221272591310abc187bb233097198e142e2e"
+                    "reference": "a4721dba4ff403e8ae8a8c99e6048f08e8df496f"
                 },
                 "require": {
                     "ext-pcre": "*",
@@ -167524,7 +167336,7 @@
                     "magento/module-ui": ">=101.1",
                     "phpunit/phpunit": "^10.5"
                 },
-                "time": "2026-12-01T14:23:02+00:00",
+                "time": "2026-12-29T10:38:54+00:00",
                 "default-branch": true,
                 "type": "magento2-module",
                 "autoload": {
@@ -193163,85 +192975,6 @@
                     "pagespeed"
                 ]
             },
-            "dev-docs/codebase-map-skill": {
-                "name": "swissup/module-pagespeed",
-                "version": "dev-docs/codebase-map-skill",
-                "version_normalized": "dev-docs/codebase-map-skill",
-                "source": {
-                    "type": "git",
-                    "url": "git@github.com:swissup/module-pagespeed.git",
-                    "reference": "1100c0ec5be2db8a8a06332ed657ce3bb081af13"
-                },
-                "require": {
-                    "ext-json": "*",
-                    "ext-pcre": "*",
-                    "ext-xml": "*",
-                    "laminas/laminas-http": "^2.6",
-                    "magento/framework": ">=103.0",
-                    "magento/module-backend": ">=102.0",
-                    "magento/module-catalog": ">=104.0",
-                    "magento/module-config": ">=101.2",
-                    "magento/module-customer": ">=103.0",
-                    "magento/module-deploy": ">=100.4",
-                    "magento/module-store": ">=101.1",
-                    "magento/module-theme": ">=101.1",
-                    "mobiledetect/mobiledetectlib": "^2.8|^3.74|^4.8",
-                    "mrclay/minify": "~3.0.0",
-                    "psr/log": "*",
-                    "swissup/module-advanced-js-bundling": "^0.1.0",
-                    "swissup/module-codemirror": "^1.1.12",
-                    "swissup/module-core": "^1.13.0",
-                    "swissup/module-image": "^1.0.0",
-                    "swissup/module-image-optimizer": "^1.1.0",
-                    "swissup/module-logger": "^2.0",
-                    "swissup/module-speculation-rules": "^1.0.3",
-                    "symfony/process": ">=4.1"
-                },
-                "require-dev": {
-                    "phpunit/phpunit": "^9.6"
-                },
-                "time": "2026-12-24T08:52:00+00:00",
-                "type": "magento2-module",
-                "extra": {
-                    "swissup": {
-                        "links": {
-                            "docs": "https://docs.swissuplabs.com/m2/extensions/pagespeed/",
-                            "changelog": "https://docs.swissuplabs.com/m2/extensions/pagespeed/changelog/",
-                            "store": "https://swissuplabs.com/page-speed-magento-2.html"
-                        }
-                    },
-                    "marketplace": {
-                        "gallery": [
-                            "https://docs.swissuplabs.com/images/marketplace/module-pagespeed.png"
-                        ],
-                        "links": {
-                            "docs": "https://docs.swissuplabs.com/m2/extensions/pagespeed/",
-                            "changelog": "https://docs.swissuplabs.com/m2/extensions/pagespeed/changelog/"
-                        }
-                    }
-                },
-                "autoload": {
-                    "files": [
-                        "registration.php"
-                    ],
-                    "psr-4": {
-                        "Swissup\\Pagespeed\\": ""
-                    }
-                },
-                "autoload-dev": {
-                    "psr-4": {
-                        "Swissup\\Pagespeed\\Test\\Unit\\": "Test/Unit/"
-                    }
-                },
-                "license": [
-                    "OSL-3.0"
-                ],
-                "description": "Swissup Pagespeed module",
-                "keywords": [
-                    "minify",
-                    "pagespeed"
-                ]
-            },
             "dev-master": {
                 "name": "swissup/module-pagespeed",
                 "version": "dev-master",
@@ -193249,7 +192982,7 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:swissup/module-pagespeed.git",
-                    "reference": "66df59605e7be9b11a2dc5a12154f4dde5f30796"
+                    "reference": "59386881b68d3f48b3a6a70ec8cfeda7a14e8cf0"
                 },
                 "require": {
                     "ext-json": "*",
@@ -193279,7 +193012,7 @@
                 "require-dev": {
                     "phpunit/phpunit": "^9.6"
                 },
-                "time": "2026-12-01T09:14:47+00:00",
+                "time": "2026-12-29T10:38:54+00:00",
                 "default-branch": true,
                 "type": "magento2-module",
                 "extra": {
@@ -208204,7 +207937,7 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:swissup/module-search-mysql-legacy.git",
-                    "reference": "f8e06bd07d5e027319d4b3457564f71de3987bfa"
+                    "reference": "8a26f5fc5a3b70651407defb7b7c17bc29c826a2"
                 },
                 "require": {
                     "magento/framework": ">=102.0",
@@ -208220,7 +207953,7 @@
                     "magento/module-store": ">=101.0",
                     "swissup/module-core": "^1.12.26"
                 },
-                "time": "2026-12-02T14:12:14+00:00",
+                "time": "2026-12-29T10:38:55+00:00",
                 "default-branch": true,
                 "type": "magento2-module",
                 "extra": {
@@ -219896,6 +219629,415 @@
                     "slick carousel",
                     "slider"
                 ]
+            }
+        },
+        "swissup/module-smart-wizard": {
+            "0.1.10": {
+                "name": "swissup/module-smart-wizard",
+                "version": "0.1.10",
+                "version_normalized": "0.1.10.0",
+                "source": {
+                    "type": "git",
+                    "url": "git@github.com:swissup/module-smart-wizard.git",
+                    "reference": "9cde4b37b23fb547afbd5896a2d11ba3d859a6f9"
+                },
+                "require": {
+                    "magento/framework": "*",
+                    "php": ">=7.4"
+                },
+                "time": "2025-10-20T10:49:00+00:00",
+                "type": "magento2-module",
+                "autoload": {
+                    "files": [
+                        "registration.php"
+                    ],
+                    "psr-4": {
+                        "Swissup\\SmartWizard\\": ""
+                    }
+                },
+                "license": [
+                    "OSL-3.0",
+                    "AFL-3.0"
+                ],
+                "description": "Swissup Smart Wizard module for Magento 2"
+            },
+            "0.1.11": {
+                "name": "swissup/module-smart-wizard",
+                "version": "0.1.11",
+                "version_normalized": "0.1.11.0",
+                "source": {
+                    "type": "git",
+                    "url": "git@github.com:swissup/module-smart-wizard.git",
+                    "reference": "b3431cd39530acec41f76ec3942c9ca106b3d33f"
+                },
+                "require": {
+                    "magento/framework": "*",
+                    "php": ">=7.4"
+                },
+                "time": "2025-10-28T09:40:59+00:00",
+                "type": "magento2-module",
+                "autoload": {
+                    "files": [
+                        "registration.php"
+                    ],
+                    "psr-4": {
+                        "Swissup\\SmartWizard\\": ""
+                    }
+                },
+                "license": [
+                    "OSL-3.0",
+                    "AFL-3.0"
+                ],
+                "description": "Swissup Smart Wizard module for Magento 2"
+            },
+            "0.1.12": {
+                "name": "swissup/module-smart-wizard",
+                "version": "0.1.12",
+                "version_normalized": "0.1.12.0",
+                "source": {
+                    "type": "git",
+                    "url": "git@github.com:swissup/module-smart-wizard.git",
+                    "reference": "7f4214ad4fb1ef0aee9933d731bdd50fff469793"
+                },
+                "require": {
+                    "magento/framework": "*",
+                    "php": ">=7.4"
+                },
+                "time": "2025-11-12T12:07:33+00:00",
+                "type": "magento2-module",
+                "autoload": {
+                    "files": [
+                        "registration.php"
+                    ],
+                    "psr-4": {
+                        "Swissup\\SmartWizard\\": ""
+                    }
+                },
+                "license": [
+                    "OSL-3.0",
+                    "AFL-3.0"
+                ],
+                "description": "Swissup Smart Wizard module for Magento 2"
+            },
+            "0.1.13": {
+                "name": "swissup/module-smart-wizard",
+                "version": "0.1.13",
+                "version_normalized": "0.1.13.0",
+                "source": {
+                    "type": "git",
+                    "url": "git@github.com:swissup/module-smart-wizard.git",
+                    "reference": "f3961e76925eeaad8b50c48d5379c27659b8b985"
+                },
+                "require": {
+                    "magento/framework": "*",
+                    "php": ">=7.4"
+                },
+                "time": "2025-11-13T11:26:46+00:00",
+                "type": "magento2-module",
+                "autoload": {
+                    "files": [
+                        "registration.php"
+                    ],
+                    "psr-4": {
+                        "Swissup\\SmartWizard\\": ""
+                    }
+                },
+                "license": [
+                    "OSL-3.0",
+                    "AFL-3.0"
+                ],
+                "description": "Swissup Smart Wizard module for Magento 2"
+            },
+            "0.1.14": {
+                "name": "swissup/module-smart-wizard",
+                "version": "0.1.14",
+                "version_normalized": "0.1.14.0",
+                "source": {
+                    "type": "git",
+                    "url": "git@github.com:swissup/module-smart-wizard.git",
+                    "reference": "3dafb707b15b18a2e1c15b913da1d51d611d2b56"
+                },
+                "require": {
+                    "magento/framework": "*",
+                    "php": ">=7.4"
+                },
+                "time": "2025-11-19T09:19:27+00:00",
+                "type": "magento2-module",
+                "autoload": {
+                    "files": [
+                        "registration.php"
+                    ],
+                    "psr-4": {
+                        "Swissup\\SmartWizard\\": ""
+                    }
+                },
+                "license": [
+                    "OSL-3.0",
+                    "AFL-3.0"
+                ],
+                "description": "Swissup Smart Wizard module for Magento 2"
+            },
+            "0.1.15": {
+                "name": "swissup/module-smart-wizard",
+                "version": "0.1.15",
+                "version_normalized": "0.1.15.0",
+                "source": {
+                    "type": "git",
+                    "url": "git@github.com:swissup/module-smart-wizard.git",
+                    "reference": "61b02ff49edfb9f51324e865b475afe3fed70824"
+                },
+                "require": {
+                    "magento/framework": "*",
+                    "php": ">=7.4"
+                },
+                "time": "2026-12-29T12:10:36+00:00",
+                "type": "magento2-module",
+                "autoload": {
+                    "files": [
+                        "registration.php"
+                    ],
+                    "psr-4": {
+                        "Swissup\\SmartWizard\\": ""
+                    }
+                },
+                "license": [
+                    "OSL-3.0",
+                    "AFL-3.0"
+                ],
+                "description": "Swissup Smart Wizard module for Magento 2"
+            },
+            "0.1.3": {
+                "name": "swissup/module-smart-wizard",
+                "version": "0.1.3",
+                "version_normalized": "0.1.3.0",
+                "source": {
+                    "type": "git",
+                    "url": "git@github.com:swissup/module-smart-wizard.git",
+                    "reference": "e456838a7ffe43fad2e0a9c0107066f2cfa70bf6"
+                },
+                "require": {
+                    "magento/framework": "*",
+                    "php": ">=7.4"
+                },
+                "time": "2025-09-02T07:51:56+00:00",
+                "type": "magento2-module",
+                "autoload": {
+                    "files": [
+                        "registration.php"
+                    ],
+                    "psr-4": {
+                        "Swissup\\SmartWizard\\": ""
+                    }
+                },
+                "license": [
+                    "OSL-3.0",
+                    "AFL-3.0"
+                ],
+                "description": "Swissup Smart Wizard module for Magento 2"
+            },
+            "0.1.4": {
+                "name": "swissup/module-smart-wizard",
+                "version": "0.1.4",
+                "version_normalized": "0.1.4.0",
+                "source": {
+                    "type": "git",
+                    "url": "git@github.com:swissup/module-smart-wizard.git",
+                    "reference": "196e5bc8014a2be21d8345b1413ef497a7f34869"
+                },
+                "require": {
+                    "magento/framework": "*",
+                    "php": ">=7.4"
+                },
+                "time": "2025-09-04T11:59:37+00:00",
+                "type": "magento2-module",
+                "autoload": {
+                    "files": [
+                        "registration.php"
+                    ],
+                    "psr-4": {
+                        "Swissup\\SmartWizard\\": ""
+                    }
+                },
+                "license": [
+                    "OSL-3.0",
+                    "AFL-3.0"
+                ],
+                "description": "Swissup Smart Wizard module for Magento 2"
+            },
+            "0.1.5": {
+                "name": "swissup/module-smart-wizard",
+                "version": "0.1.5",
+                "version_normalized": "0.1.5.0",
+                "source": {
+                    "type": "git",
+                    "url": "git@github.com:swissup/module-smart-wizard.git",
+                    "reference": "791f91130d7071e2df9e80843b24204822afdce2"
+                },
+                "require": {
+                    "magento/framework": "*",
+                    "php": ">=7.4"
+                },
+                "time": "2025-09-05T10:52:56+00:00",
+                "type": "magento2-module",
+                "autoload": {
+                    "files": [
+                        "registration.php"
+                    ],
+                    "psr-4": {
+                        "Swissup\\SmartWizard\\": ""
+                    }
+                },
+                "license": [
+                    "OSL-3.0",
+                    "AFL-3.0"
+                ],
+                "description": "Swissup Smart Wizard module for Magento 2"
+            },
+            "0.1.6": {
+                "name": "swissup/module-smart-wizard",
+                "version": "0.1.6",
+                "version_normalized": "0.1.6.0",
+                "source": {
+                    "type": "git",
+                    "url": "git@github.com:swissup/module-smart-wizard.git",
+                    "reference": "603e3cead3ea173a372a1b6f09577c048c116b20"
+                },
+                "require": {
+                    "magento/framework": "*",
+                    "php": ">=7.4"
+                },
+                "time": "2025-09-12T09:03:59+00:00",
+                "type": "magento2-module",
+                "autoload": {
+                    "files": [
+                        "registration.php"
+                    ],
+                    "psr-4": {
+                        "Swissup\\SmartWizard\\": ""
+                    }
+                },
+                "license": [
+                    "OSL-3.0",
+                    "AFL-3.0"
+                ],
+                "description": "Swissup Smart Wizard module for Magento 2"
+            },
+            "0.1.7": {
+                "name": "swissup/module-smart-wizard",
+                "version": "0.1.7",
+                "version_normalized": "0.1.7.0",
+                "source": {
+                    "type": "git",
+                    "url": "git@github.com:swissup/module-smart-wizard.git",
+                    "reference": "30c316d5f4815169ccb6236b8d71ec3a40bdbed8"
+                },
+                "require": {
+                    "magento/framework": "*",
+                    "php": ">=7.4"
+                },
+                "time": "2025-10-09T09:06:34+00:00",
+                "type": "magento2-module",
+                "autoload": {
+                    "files": [
+                        "registration.php"
+                    ],
+                    "psr-4": {
+                        "Swissup\\SmartWizard\\": ""
+                    }
+                },
+                "license": [
+                    "OSL-3.0",
+                    "AFL-3.0"
+                ],
+                "description": "Swissup Smart Wizard module for Magento 2"
+            },
+            "0.1.8": {
+                "name": "swissup/module-smart-wizard",
+                "version": "0.1.8",
+                "version_normalized": "0.1.8.0",
+                "source": {
+                    "type": "git",
+                    "url": "git@github.com:swissup/module-smart-wizard.git",
+                    "reference": "81d6c278028c7a447ba173786e753abcf8bfb19c"
+                },
+                "require": {
+                    "magento/framework": "*",
+                    "php": ">=7.4"
+                },
+                "time": "2025-10-15T15:26:48+00:00",
+                "type": "magento2-module",
+                "autoload": {
+                    "files": [
+                        "registration.php"
+                    ],
+                    "psr-4": {
+                        "Swissup\\SmartWizard\\": ""
+                    }
+                },
+                "license": [
+                    "OSL-3.0",
+                    "AFL-3.0"
+                ],
+                "description": "Swissup Smart Wizard module for Magento 2"
+            },
+            "0.1.9": {
+                "name": "swissup/module-smart-wizard",
+                "version": "0.1.9",
+                "version_normalized": "0.1.9.0",
+                "source": {
+                    "type": "git",
+                    "url": "git@github.com:swissup/module-smart-wizard.git",
+                    "reference": "e7573b3b1e4fb16914b22354b226ec7eadfc7b99"
+                },
+                "require": {
+                    "magento/framework": "*",
+                    "php": ">=7.4"
+                },
+                "time": "2025-10-16T14:47:38+00:00",
+                "type": "magento2-module",
+                "autoload": {
+                    "files": [
+                        "registration.php"
+                    ],
+                    "psr-4": {
+                        "Swissup\\SmartWizard\\": ""
+                    }
+                },
+                "license": [
+                    "OSL-3.0",
+                    "AFL-3.0"
+                ],
+                "description": "Swissup Smart Wizard module for Magento 2"
+            },
+            "dev-master": {
+                "name": "swissup/module-smart-wizard",
+                "version": "dev-master",
+                "version_normalized": "dev-master",
+                "source": {
+                    "type": "git",
+                    "url": "git@github.com:swissup/module-smart-wizard.git",
+                    "reference": "61b02ff49edfb9f51324e865b475afe3fed70824"
+                },
+                "require": {
+                    "magento/framework": "*",
+                    "php": ">=7.4"
+                },
+                "time": "2026-12-29T12:10:36+00:00",
+                "default-branch": true,
+                "type": "magento2-module",
+                "autoload": {
+                    "files": [
+                        "registration.php"
+                    ],
+                    "psr-4": {
+                        "Swissup\\SmartWizard\\": ""
+                    }
+                },
+                "license": [
+                    "OSL-3.0",
+                    "AFL-3.0"
+                ],
+                "description": "Swissup Smart Wizard module for Magento 2"
             }
         },
         "swissup/module-social-core": {

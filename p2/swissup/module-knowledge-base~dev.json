@@ -8,11 +8,11 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:swissup/module-knowledge-base.git",
-                    "reference": "a4721dba4ff403e8ae8a8c99e6048f08e8df496f"
+                    "reference": "b6864a2f1002054e79cf3c648b85cbc23f1eb058"
                 },
                 "require": {
                     "ext-pcre": "*",
-                    "magento/framework": ">=102.0",
+                    "magento/framework": "103.0.*",
                     "magento/module-backend": ">=101.0",
                     "magento/module-cms": ">=103.0",
                     "magento/module-contact": ">=100.3",
@@ -21,16 +21,17 @@
                     "magento/module-store": ">=101.0",
                     "magento/module-ui": ">=101.1",
                     "magento/module-widget": ">=101.1",
+                    "php": "~8.2.0 || ~8.3.0 || ~8.4.0",
                     "psr/log": "*",
                     "swissup/module-core": "^1.12.27"
                 },
                 "require-dev": {
-                    "magento/framework": ">=102.0",
+                    "magento/framework": "103.0.*",
                     "magento/module-store": ">=101.0",
                     "magento/module-ui": ">=101.1",
                     "phpunit/phpunit": "^10.5"
                 },
-                "time": "2026-12-29T10:38:54+00:00",
+                "time": "2026-12-30T12:18:44+00:00",
                 "default-branch": true,
                 "type": "magento2-module",
                 "autoload": {

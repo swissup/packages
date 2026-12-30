@@ -48822,7 +48822,7 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:swissup/hyva-content-builder.git",
-                    "reference": "51d3374691de8e11e4800936c8f865f20feeeec7"
+                    "reference": "5f6ce468dd2c4d200ebf84d2f76e99363ba44672"
                 },
                 "require": {
                     "hyva-themes/magento2-compat-module-fallback": "*",
@@ -48839,7 +48839,7 @@
                 "replace": {
                     "swissup/hyva-breeze-content-builder": "*"
                 },
-                "time": "2026-11-30T05:59:53+00:00",
+                "time": "2026-12-30T16:12:55+00:00",
                 "default-branch": true,
                 "type": "magento2-module",
                 "autoload": {
@@ -97457,7 +97457,7 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:breezefront/module-breeze-ai.git",
-                    "reference": "af3ebb481504c8be489749a57998224880ff2f35"
+                    "reference": "45522e479c6f37393cb08b38ba96e97cf83580d6"
                 },
                 "require": {
                     "openai-php/client": "^0.22",
@@ -97470,7 +97470,7 @@
                 "suggest": {
                     "swissup/module-breeze-content-builder": "Content Builder integration: Build Landing Page and the editor's AI chat panel compose their result out of its components and write it as a Content Builder draft, and its editor gains a per-field AI Generate button (that button needs 1.2.3 or newer, the first release whose property panel fires the bcb:fieldRowReady event it attaches to)."
                 },
-                "time": "2026-12-29T12:20:07+00:00",
+                "time": "2026-12-30T14:16:54+00:00",
                 "default-branch": true,
                 "type": "magento2-module",
                 "autoload": {
@@ -99009,7 +99009,7 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:breezefront/module-breeze-content-builder.git",
-                    "reference": "315da1338727be72e243a0b50c3d429142341488"
+                    "reference": "c5f54695bde456988559866753a39f0ad891918d"
                 },
                 "require": {
                     "magento/framework": "^103.0",
@@ -99040,7 +99040,7 @@
                     "swissup/module-breeze-content-builder-migration": "Page Builder to BCB migration tools",
                     "swissup/module-marketplace": "Runs the BcbCmsPage installer command shipped with sample content"
                 },
-                "time": "2026-12-07T09:20:05+00:00",
+                "time": "2026-12-30T16:09:38+00:00",
                 "default-branch": true,
                 "type": "magento2-module",
                 "autoload": {
@@ -167667,11 +167667,11 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:swissup/module-knowledge-base.git",
-                    "reference": "a4721dba4ff403e8ae8a8c99e6048f08e8df496f"
+                    "reference": "b6864a2f1002054e79cf3c648b85cbc23f1eb058"
                 },
                 "require": {
                     "ext-pcre": "*",
-                    "magento/framework": ">=102.0",
+                    "magento/framework": "103.0.*",
                     "magento/module-backend": ">=101.0",
                     "magento/module-cms": ">=103.0",
                     "magento/module-contact": ">=100.3",
@@ -167680,16 +167680,17 @@
                     "magento/module-store": ">=101.0",
                     "magento/module-ui": ">=101.1",
                     "magento/module-widget": ">=101.1",
+                    "php": "~8.2.0 || ~8.3.0 || ~8.4.0",
                     "psr/log": "*",
                     "swissup/module-core": "^1.12.27"
                 },
                 "require-dev": {
-                    "magento/framework": ">=102.0",
+                    "magento/framework": "103.0.*",
                     "magento/module-store": ">=101.0",
                     "magento/module-ui": ">=101.1",
                     "phpunit/phpunit": "^10.5"
                 },
-                "time": "2026-12-29T10:38:54+00:00",
+                "time": "2026-12-30T12:18:44+00:00",
                 "default-branch": true,
                 "type": "magento2-module",
                 "autoload": {
@@ -208390,7 +208391,7 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:swissup/module-search-mysql-like.git",
-                    "reference": "df73d3edd786ba8ba425d3d39301790b863fb60c"
+                    "reference": "f0ebd85daacc24e13bd3e9ffb17789b05dd0808a"
                 },
                 "require": {
                     "magento/framework": "^101.0|^102.0",
@@ -208398,7 +208399,7 @@
                     "swissup/module-ajaxsearch": "^1.9.8",
                     "swissup/module-core": "^1.10.3"
                 },
-                "time": "2020-07-31T14:26:10+00:00",
+                "time": "2026-12-30T13:06:59+00:00",
                 "default-branch": true,
                 "type": "magento2-module",
                 "autoload": {
@@ -208417,7 +208418,8 @@
                     "mysql",
                     "score",
                     "search"
-                ]
+                ],
+                "abandoned": "swissup/module-search-mysql-legacy"
             }
         },
         "swissup/module-seo-canonical": {
@@ -298033,12 +298035,12 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:swissup/theme-frontend-argentobreeze-business.git",
-                    "reference": "76f3bdb3fa4c4a6acb44857212a36bc02bfe3ddc"
+                    "reference": "5f76938efea0e01c800732b3b9cdf616c8d608da"
                 },
                 "require": {
                     "swissup/theme-frontend-argentobreeze-blank": "^3.1.0"
                 },
-                "time": "2026-12-22T22:24:04+00:00",
+                "time": "2026-12-30T16:16:21+00:00",
                 "default-branch": true,
                 "type": "magento2-theme",
                 "autoload": {
@@ -298756,12 +298758,12 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:swissup/theme-frontend-argentobreeze-chic.git",
-                    "reference": "2d383b6172df739d20cb7a387b50214ae4d4cf1c"
+                    "reference": "93e0ac5d559fa294c5c208fa8039c588ee77aeb5"
                 },
                 "require": {
                     "swissup/theme-frontend-argentobreeze-blank": "^3.1.0"
                 },
-                "time": "2026-12-10T22:49:37+00:00",
+                "time": "2026-12-30T17:00:11+00:00",
                 "default-branch": true,
                 "type": "magento2-theme",
                 "autoload": {

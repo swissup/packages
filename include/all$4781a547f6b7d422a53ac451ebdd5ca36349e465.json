@@ -66529,7 +66529,7 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:swissup/module-ajaxlayerednavigation.git",
-                    "reference": "2a917acb10a5966db99888b19210efa846d1322c"
+                    "reference": "19af4494cce71d08a7ee92a589ad0e185c6b51da"
                 },
                 "require": {
                     "magento/framework": ">=102.0",
@@ -66551,7 +66551,7 @@
                     "swissup/module-core": "^1.12.27",
                     "swissup/module-rtl": "^1.3.4"
                 },
-                "time": "2026-12-29T14:45:12+00:00",
+                "time": "2026-12-31T12:37:50+00:00",
                 "default-branch": true,
                 "type": "magento2-module",
                 "extra": {
@@ -97485,14 +97485,14 @@
                 ],
                 "description": "Breeze AI module for Magento 2"
             },
-            "dev-master": {
+            "dev-feat/351-widget-hint": {
                 "name": "swissup/module-breeze-ai",
-                "version": "dev-master",
-                "version_normalized": "dev-master",
+                "version": "dev-feat/351-widget-hint",
+                "version_normalized": "dev-feat/351-widget-hint",
                 "source": {
                     "type": "git",
                     "url": "git@github.com:breezefront/module-breeze-ai.git",
-                    "reference": "e56acb2bb755756a297fbde381d8b4515ba73267"
+                    "reference": "54ed9fec167ecf7fba72dbd167f75f0ab176ba88"
                 },
                 "require": {
                     "openai-php/client": "^0.22",
@@ -97505,7 +97505,77 @@
                 "suggest": {
                     "swissup/module-breeze-content-builder": "Content Builder integration: Build Landing Page and the editor's AI chat panel compose their result out of its components and write it as a Content Builder draft, and its editor gains a per-field AI Generate button (that button needs 1.2.3 or newer, the first release whose property panel fires the bcb:fieldRowReady event it attaches to)."
                 },
-                "time": "2026-12-31T10:37:56+00:00",
+                "time": "2026-12-31T12:29:06+00:00",
+                "type": "magento2-module",
+                "autoload": {
+                    "files": [
+                        "registration.php"
+                    ],
+                    "psr-4": {
+                        "Swissup\\BreezeAi\\": ""
+                    }
+                },
+                "license": [
+                    "OSL-3.0"
+                ],
+                "description": "Breeze AI module for Magento 2"
+            },
+            "dev-fix/291-gemini-billed-failures": {
+                "name": "swissup/module-breeze-ai",
+                "version": "dev-fix/291-gemini-billed-failures",
+                "version_normalized": "dev-fix/291-gemini-billed-failures",
+                "source": {
+                    "type": "git",
+                    "url": "git@github.com:breezefront/module-breeze-ai.git",
+                    "reference": "1d3741b12c0933f64282712f5ec5bf7ca08548a1"
+                },
+                "require": {
+                    "openai-php/client": "^0.22",
+                    "php": "^8.2",
+                    "swissup/module-core": "*"
+                },
+                "require-dev": {
+                    "swissup/module-logger": "*"
+                },
+                "suggest": {
+                    "swissup/module-breeze-content-builder": "Content Builder integration: Build Landing Page and the editor's AI chat panel compose their result out of its components and write it as a Content Builder draft, and its editor gains a per-field AI Generate button (that button needs 1.2.3 or newer, the first release whose property panel fires the bcb:fieldRowReady event it attaches to)."
+                },
+                "time": "2026-12-31T12:19:20+00:00",
+                "type": "magento2-module",
+                "autoload": {
+                    "files": [
+                        "registration.php"
+                    ],
+                    "psr-4": {
+                        "Swissup\\BreezeAi\\": ""
+                    }
+                },
+                "license": [
+                    "OSL-3.0"
+                ],
+                "description": "Breeze AI module for Magento 2"
+            },
+            "dev-master": {
+                "name": "swissup/module-breeze-ai",
+                "version": "dev-master",
+                "version_normalized": "dev-master",
+                "source": {
+                    "type": "git",
+                    "url": "git@github.com:breezefront/module-breeze-ai.git",
+                    "reference": "99e77db0b02666e9b96c167c2dcd0f763e6fadba"
+                },
+                "require": {
+                    "openai-php/client": "^0.22",
+                    "php": "^8.2",
+                    "swissup/module-core": "*"
+                },
+                "require-dev": {
+                    "swissup/module-logger": "*"
+                },
+                "suggest": {
+                    "swissup/module-breeze-content-builder": "Content Builder integration: Build Landing Page and the editor's AI chat panel compose their result out of its components and write it as a Content Builder draft, and its editor gains a per-field AI Generate button (that button needs 1.2.3 or newer, the first release whose property panel fires the bcb:fieldRowReady event it attaches to)."
+                },
+                "time": "2026-12-31T12:07:59+00:00",
                 "default-branch": true,
                 "type": "magento2-module",
                 "autoload": {

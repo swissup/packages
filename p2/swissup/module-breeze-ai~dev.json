@@ -3,12 +3,12 @@
         "swissup/module-breeze-ai": [
             {
                 "name": "swissup/module-breeze-ai",
-                "version": "dev-feat/351-widget-hint",
-                "version_normalized": "dev-feat/351-widget-hint",
+                "version": "dev-fix/flat-text-removal",
+                "version_normalized": "dev-fix/flat-text-removal",
                 "source": {
                     "type": "git",
                     "url": "git@github.com:breezefront/module-breeze-ai.git",
-                    "reference": "54ed9fec167ecf7fba72dbd167f75f0ab176ba88"
+                    "reference": "0886da4c3c8d8c6d05fc3df7dd891f9341fc54ed"
                 },
                 "require": {
                     "openai-php/client": "^0.22",
@@ -21,42 +21,7 @@
                 "suggest": {
                     "swissup/module-breeze-content-builder": "Content Builder integration: Build Landing Page and the editor's AI chat panel compose their result out of its components and write it as a Content Builder draft, and its editor gains a per-field AI Generate button (that button needs 1.2.3 or newer, the first release whose property panel fires the bcb:fieldRowReady event it attaches to)."
                 },
-                "time": "2026-12-31T12:29:06+00:00",
-                "type": "magento2-module",
-                "autoload": {
-                    "files": [
-                        "registration.php"
-                    ],
-                    "psr-4": {
-                        "Swissup\\BreezeAi\\": ""
-                    }
-                },
-                "license": [
-                    "OSL-3.0"
-                ],
-                "description": "Breeze AI module for Magento 2"
-            },
-            {
-                "name": "swissup/module-breeze-ai",
-                "version": "dev-fix/291-gemini-billed-failures",
-                "version_normalized": "dev-fix/291-gemini-billed-failures",
-                "source": {
-                    "type": "git",
-                    "url": "git@github.com:breezefront/module-breeze-ai.git",
-                    "reference": "1d3741b12c0933f64282712f5ec5bf7ca08548a1"
-                },
-                "require": {
-                    "openai-php/client": "^0.22",
-                    "php": "^8.2",
-                    "swissup/module-core": "*"
-                },
-                "require-dev": {
-                    "swissup/module-logger": "*"
-                },
-                "suggest": {
-                    "swissup/module-breeze-content-builder": "Content Builder integration: Build Landing Page and the editor's AI chat panel compose their result out of its components and write it as a Content Builder draft, and its editor gains a per-field AI Generate button (that button needs 1.2.3 or newer, the first release whose property panel fires the bcb:fieldRowReady event it attaches to)."
-                },
-                "time": "2026-12-31T12:19:20+00:00",
+                "time": "2027-01-01T11:51:10+00:00",
                 "type": "magento2-module",
                 "autoload": {
                     "files": [
@@ -78,7 +43,7 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:breezefront/module-breeze-ai.git",
-                    "reference": "99e77db0b02666e9b96c167c2dcd0f763e6fadba"
+                    "reference": "722fdc6a4348128f1da85eb8d67b875e5895b0a6"
                 },
                 "require": {
                     "openai-php/client": "^0.22",
@@ -91,7 +56,7 @@
                 "suggest": {
                     "swissup/module-breeze-content-builder": "Content Builder integration: Build Landing Page and the editor's AI chat panel compose their result out of its components and write it as a Content Builder draft, and its editor gains a per-field AI Generate button (that button needs 1.2.3 or newer, the first release whose property panel fires the bcb:fieldRowReady event it attaches to)."
                 },
-                "time": "2026-12-31T12:07:59+00:00",
+                "time": "2027-01-01T11:38:27+00:00",
                 "default-branch": true,
                 "type": "magento2-module",
                 "autoload": {
